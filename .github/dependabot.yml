@@ -1,0 +1,25 @@
+version: 2
+
+# All version updates arrive together as one pull request per week, across every ecosystem below.
+# Every update type is included, because updates left out of a multi-ecosystem group may not be
+# proposed at all. Security updates are not part of this and still arrive on their own.
+multi-ecosystem-groups:
+  dependencies:
+    schedule:
+      interval: weekly
+
+updates:
+  - package-ecosystem: npm
+    directory: /
+    multi-ecosystem-group: dependencies
+    patterns: ["*"]
+
+  - package-ecosystem: docker
+    directory: /
+    multi-ecosystem-group: dependencies
+    patterns: ["*"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    multi-ecosystem-group: dependencies
+    patterns: ["*"]
