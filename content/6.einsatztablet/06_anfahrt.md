@@ -9,7 +9,7 @@ description: Die Anfahrt-Ansicht im EinsatzTablet – Navigation starten, Funkst
 
 Die Anfahrt bündelt alles, was auf dem Weg zum Einsatzort wichtig ist. Bei **Status 3** wechselt das Tablet automatisch hierher (siehe [Alarmierung](/einsatztablet/04_alarmierung#status-3-automatisch-zur-anfahrt)).
 
-![Screenshot: Anfahrt mit Karte, Lagemeldungen, Stärke und Einsatzmitteln](/images/einsatztablet/10_anfahrt.png)
+![Screenshot: Anfahrt mit Karte, Funkstatus, Stärke, Protokoll und Einsatzmitteln](/images/einsatztablet/10_anfahrt.png)
 
 ---
 
