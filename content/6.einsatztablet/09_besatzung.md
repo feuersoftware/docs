@@ -5,7 +5,9 @@ description: Stärkemeldung und namentliche Besatzung im EinsatzTablet – Schne
 
 # Besatzung
 
-**Einsatz → Besatzung** (oder Schnellaktion **„Besatzung"**, oder **„Melden"** auf der Anfahrt)
+**Einsatz → Besatzung** (oder Schnellaktion **„Besatzung"**, oder **„Melden"** / **„Ändern"** auf der Anfahrt)
+
+Von der Anfahrt, über die Schnellaktion und über die Fahrzeuge der Anfahrt öffnet sich die Besatzung als Fenster. Es schließt sich, sobald die Meldung gesendet ist – ein Tippfehler wird durch eine erneute Meldung korrigiert.
 
 Über die Besatzung meldet das Fahrzeug, mit wie vielen Kräften es ausrückt – schnell als **Stärke** oder vollständig als **namentliche Besatzung** mit Funktionen. Die Meldung geht sofort an Connect und ist im **EinsatzManager**, in der [Anfahrt](/einsatztablet/06_anfahrt) aller Tablets und im Einsatzbericht sichtbar.
 

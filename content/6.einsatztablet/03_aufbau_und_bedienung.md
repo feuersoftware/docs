@@ -55,8 +55,8 @@ Welche Ansicht ohne geöffneten Einsatz erscheint, wird unter **Setup → Anzeig
 
 ![Screenshot: Einsatzliste mit laufenden Einsätzen](/images/einsatztablet/03_einsatzliste.png)
 
-- Unter **„Laufend"** stehen alle laufenden Einsätze; **„Geschlossene Einsätze anzeigen"** lädt zusätzlich die abgeschlossenen (einschaltbar unter Setup → Anzeige & Filter)
-- Jede Karte zeigt Stichwort, Adresse, Status („Aktiv" / „Geschlossen"), Einheiten, Personal und die zugewiesenen Einheiten
+- Unter **„Laufend"** stehen alle laufenden Einsätze; **„Geschlossene Einsätze anzeigen"** lädt zusätzlich die abgeschlossenen (der Button lässt sich unter Setup → Anzeige & Filter ausblenden)
+- Jede Karte zeigt Stichwort, Adresse, Status („Aktiv" / „Geschlossen"), Einheiten, Personal und die zugewiesenen Einheiten. Sieht das Fahrzeug die Einsätze mehrerer Standorte, steht der **Standort** des Einsatzes als eigenes Feld neben dem Status
 - **„Nach Standort filtern"** – nur verfügbar, wenn das Fahrzeug die Einsätze aller Standorte der Organisation sehen darf
 - **„Neuer Einsatz"** – legt einen Einsatz direkt am Tablet an (Modus „Einfach" oder „Detailliert", mit **„Aktueller Standort"** als Einsatzadresse). Darf das Fahrzeug die Einsätze aller Standorte der Organisation sehen, wird beim Anlegen auch der **Standort** des Einsatzes gewählt. Abschaltbar über die Einstellung „Einsätze anlegen erlauben"
 

@@ -59,8 +59,20 @@ Wo die Dateien gespeichert werden (Connect Storage oder Nextcloud des Standorts)
 
 - **Grunddaten** und **Dokumentation** zeigen, welche Angaben noch fehlen („Vollständig" bzw. „2 Felder fehlen")
 - **„Daten vervollständigen"** führt Schritt für Schritt durch alle fehlenden Felder – mit Vorschlägen wie „Rauchentwicklung sichtbar" oder „Brandbekämpfung" zum Antippen
-- **„Bericht herunterladen"** – erstellt den Einsatzbericht als PDF
-- **„Über EinsatzMonitor drucken"** – sendet den Bericht an einen EinsatzMonitor des Standorts zum Drucken
+- **„Bericht herunterladen"** – erstellt den Einsatzbericht als PDF mit der Auswahl darüber (siehe [Inhalt des Berichts](#inhalt-des-berichts))
+- **„Über EinsatzMonitor drucken"** – sendet den Bericht an einen EinsatzMonitor des Standorts zum Drucken. Der EinsatzMonitor druckt mit den Standardeinstellungen der Organisation, ohne die Auswahl am Tablet
+
+### Inhalt des Berichts
+
+Vor dem Herunterladen lässt sich festlegen, was in den Bericht kommt – wie im EinsatzManager:
+
+| Bereich | Auswahl |
+|---|---|
+| **Berichtsabschnitte** | Einsatzdaten, Zusätzliche Infos, Fahrzeugbesatzung, Lagemeldung, Protokoll – ein Tipp auf eine Zeile schließt den Abschnitt ein oder aus. Beim Protokoll legt **„Filtern"** fest, welche Ereignisarten aufgenommen werden („… von … Ereignisarten") |
+| **Lagekarte** | Die [Kartenformen](/einsatztablet/07_karte#kartenformen) des Einsatzes auf einer Karte mit Legende – einzeln wählbar, „Alle auswählen" / „Keine auswählen" (bis zu 50 Formen) |
+| **Bilddokumentation** | Über **„Bilder auswählen"** Fotos des Einsatzes wählen – sie stehen am Ende des Berichts, zwei pro Seite (bis zu 10 Bilder) |
+
+Mindestens ein Abschnitt, eine Form oder ein Bild muss gewählt sein.
 
 Der Einsatzbericht muss für die Organisation in Connect aktiviert sein; andernfalls steht dort „Für diese Organisation nicht verfügbar." Inhalt und Aufbau des Berichts: [Organisationseinstellungen – Einsatzberichte](/connect/12_organisationseinstellungen#einsatzberichte)
 

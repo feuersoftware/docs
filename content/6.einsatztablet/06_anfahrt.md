@@ -1,6 +1,6 @@
 ---
 title: Anfahrt
-description: Die Anfahrt-Ansicht im EinsatzTablet – Navigation starten, Funkstatus setzen, Lagemeldungen der Ersteintreffenden, Stärke, Gesamtstärke und Einsatzmittel
+description: Die Anfahrt-Ansicht im EinsatzTablet – Navigation starten, Funkstatus setzen, Protokoll mit Lagemeldungen der Ersteintreffenden, Stärke, Gesamtstärke und Einsatzmittel
 ---
 
 # Anfahrt
@@ -30,9 +30,13 @@ Die Route wird immer **mit dem Auto** berechnet. Ist die gewählte App nicht ins
 
 ---
 
-## Lagemeldungen der Ersteintreffenden
+## Protokoll
 
-Die neuesten Lagemeldungen aus Protokoll, EinsatzManager und von anderen Fahrzeugen – so weiß die Besatzung schon auf der Anfahrt, was sie erwartet. Über den Filter lassen sich die angezeigten Kategorien einschränken.
+Die neuesten Einträge aus dem [Protokoll](/einsatztablet/08_protokoll) – Lagemeldungen der Ersteintreffenden, Einträge aus dem EinsatzManager und von anderen Fahrzeugen. So weiß die Besatzung schon auf der Anfahrt, was sie erwartet.
+
+- **„Filter"** schränkt die angezeigten Kategorien ein, z. B. nur Lagemeldungen. Der Filter der Anfahrt ist unabhängig von dem in Übersicht und Protokoll; welche Einträge beim Öffnen eines Einsatzes zu sehen sind, wird unter [Setup → Anzeige & Filter → Protokollfilter](/einsatztablet/15_setup#protokollfilter) festgelegt
+- **„Maximieren"** vergrößert die Karte, um mehr Einträge zu sehen
+- **„Stand HH:MM"** erscheint, wenn die Einträge nicht neu geladen werden konnten – ein Tipp darauf lädt neu
 
 ---
 
@@ -46,7 +50,13 @@ Das Tastenfeld erscheint nur, wenn der Status am Tablet gesetzt werden darf – 
 
 ## Stärke
 
-Die Karte **„Stärke"** zeigt die gemeldete Stärke des eigenen Fahrzeugs (z. B. 1/8 mit 4 PA). **„Melden"** öffnet die [Besatzung](/einsatztablet/09_besatzung).
+Eine schmale Zeile **„Stärke"** zeigt die gemeldete Stärke des eigenen Fahrzeugs (z. B. 1/8 mit 4 PA), damit die Liste der Einsatzmittel möglichst viel Platz behält:
+
+- **„Melden"** – noch keine Stärke gemeldet
+- **„Ändern"** – Stärke ist gemeldet und kann korrigiert werden
+- **„Fahrzeug zuweisen"** – das eigene Fahrzeug ist dem Einsatz noch nicht zugewiesen
+
+„Melden" und „Ändern" öffnen die [Besatzung](/einsatztablet/09_besatzung) als Fenster über der Anfahrt. Sobald die Stärke oder die namentliche Besatzung gesendet ist, schließt es sich wieder – die Besatzung ist mit einem Tipp zurück in der Anfahrt.
 
 ---
 
@@ -57,7 +67,18 @@ Die Liste **„Einsatzmittel"** zeigt alle beteiligten Fahrzeuge mit Funkstatus,
 - **Sortierung:** Standard, Status oder Statuszeit
 - **Darstellung:** „Kompaktansicht" oder „Kachelansicht"
 - **Stärke melden:** Über den Stift an einem Fahrzeug lässt sich die Stärke auch **für andere Fahrzeuge** eintragen
-- **„Einsatzmittel hinzufügen"** – ein Fahrzeug aus Connect oder per Freitext ein externes Fahrzeug zum Einsatz hinzufügen
+- **Tags:** Die Tags eines Fahrzeugs stehen in einer eigenen Zeile – Tags einer [Kartenform](/einsatztablet/07_karte#kartenformen) mit einem Balken in deren Farbe, freie Tags umrandet. Passen nicht alle in die Zeile, zeigt ein Tipp darauf alle Tags in voller Länge
+- **„Einsatzmittel hinzufügen"** – weitere Fahrzeuge zum Einsatz hinzufügen, siehe unten
+
+### Einsatzmittel hinzufügen
+
+Der Dialog **„Einsatzmittel hinzufügen"** zeigt alle Fahrzeuge, die noch nicht im Einsatz sind, als Chips mit Funkstatus – gruppiert nach Standort (der eigene zuerst), danach die externen Einheiten. So ist auch auf einen Blick zu sehen, wer noch frei ist.
+
+1. Die gewünschten Fahrzeuge antippen – sie werden markiert, ein zweiter Tipp nimmt die Markierung zurück. Über **„Einsatzmittel suchen oder Freitext eingeben"** lässt sich die Liste filtern
+2. Für ein Fahrzeug, das nicht in Connect angelegt ist, den Namen eingeben und mit **+** (oder der Eingabetaste) als **Freitext** übernehmen. So lassen sich auch mehrere Freitexte nacheinander sammeln
+3. **„… hinzufügen"** – alle markierten Fahrzeuge und Freitexte werden gemeinsam dem Einsatz zugewiesen
+
+Klappt die Zuweisung nur für einen Teil, bleibt der Dialog offen und die fehlgeschlagenen Einsatzmittel bleiben markiert („… von … Einsatzmitteln konnten nicht zugewiesen werden. Sie sind noch markiert.").
 
 Darüber fasst **„Gesamtstärke"** den Einsatz zusammen: Einheiten, Personal und PA – jeweils **im Einsatz**, **beendet** und **gesamt**, dazu die Verteilung der Funkstatus und die Herkunft („Eigene" / „Andere Organisationen"). Die Filter **„Ohne Stärkemeldung"** und **„Mit PA"** zeigen schnell, welche Einheiten noch nicht gemeldet haben bzw. Atemschutzgeräteträger mitbringen.
 

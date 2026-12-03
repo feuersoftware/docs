@@ -59,4 +59,4 @@ Die Mängelmeldung erscheint sofort im [Connect Portal](/connect/10_defektberich
 
 > Die Kategorie lässt sich nach dem Anlegen nicht mehr ändern.
 
-Mängel lassen sich unter [Setup → Anzeige & Filter → „Mängelmeldungen anzeigen"](/einsatztablet/15_setup#anzeige-filter) ausblenden.
+Mängel lassen sich unter [Setup → Anzeige & Filter → „Mängelmeldungen anzeigen"](/einsatztablet/15_setup#anzeige-filter) ausblenden. Hat die Organisation die Mängelmeldung in Connect deaktiviert, sind Bereich, Schnellaktion und Hinweis in der Übersicht auf dem Tablet immer ausgeblendet.

@@ -30,7 +30,13 @@ Einträge, die über [Einsatzdaten teilen](/connect/07_einsaetze#einsatzdaten-te
 
 ## Filtern
 
-Über **„Filter"** öffnet sich **„Anzeige filtern"**: Einzelne Kategorien lassen sich aus- und einblenden – auch die Einträge **„Kartenform angelegt"**, **„Tags geändert"** und **„Notiz geändert"** haben jeweils eine eigene Zeile. Der gleiche Filter steht in der Übersicht (Sachverhalt) und in der Anfahrt zur Verfügung. Ein aktiver Filter wird als „Filter: Aktiv" angezeigt. Der Filter gilt, solange der Einsatz geöffnet ist; beim nächsten Einsatz gilt wieder die Standardauswahl.
+Über **„Filter"** öffnet sich **„Anzeige filtern – Protokoll"**: Einzelne Kategorien lassen sich aus- und einblenden – auch die Einträge **„Kartenform angelegt"**, **„Tags geändert"** und **„Notiz geändert"** haben jeweils eine eigene Zeile. Ein aktiver Filter wird als „Filter: Aktiv" angezeigt.
+
+Protokoll, [Anfahrt](/einsatztablet/06_anfahrt#protokoll) und [Übersicht](/einsatztablet/05_uebersicht#protokoll) haben **jeweils einen eigenen Filter** – so kann die Anfahrt z. B. nur Lagemeldungen zeigen, während im Protokoll alles steht.
+
+Mit welcher Auswahl jeder Tab in einen Einsatz startet, wird unter [Setup → Anzeige & Filter → Protokollfilter](/einsatztablet/15_setup#protokollfilter) festgelegt. Dort lässt sich auch einstellen, dass der zuletzt im Einsatz gewählte Filter für die nächsten Einsätze erhalten bleibt.
+
+Konnten die Einträge nicht neu geladen werden, zeigt das Protokoll **„Stand HH:MM"** neben dem Filter – die angezeigten Einträge können dann veraltet sein. Ein Tipp darauf lädt neu.
 
 ---
 
@@ -42,7 +48,7 @@ Rechts im Bereich **„Neuer Eintrag"**:
 2. Text eingeben
 3. **„Eintragen"**
 
-Der Eintrag erscheint sofort im Protokoll und im EinsatzManager. Lagemeldungen sind zusätzlich auf der [Anfahrt](/einsatztablet/06_anfahrt) unter „Lagemeldungen der Ersteintreffenden" zu sehen.
+Der Eintrag erscheint sofort im Protokoll und im EinsatzManager. Lagemeldungen sind zusätzlich auf der [Anfahrt](/einsatztablet/06_anfahrt#protokoll) und in der [Übersicht](/einsatztablet/05_uebersicht#protokoll) zu sehen.
 
 > Schneller geht es über die Schnellaktion **„Meldung erstellen"** – von jeder Seite aus.
 

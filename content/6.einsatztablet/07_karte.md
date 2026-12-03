@@ -1,6 +1,6 @@
 ---
 title: Karte
-description: Die Einsatzkarte im EinsatzTablet – Kartentypen, Kartenebenen und Legende, Kartenformen und Bereiche, Wasserversorgung, Waldwege (Navlog), Einsatzort verschieben, what3words, iKAT und Rettungsdatenblätter
+description: Die Einsatzkarte im EinsatzTablet – Kartentypen, Kartenebenen und Legende, Kartenformen und Bereiche, Flächen schnell festlegen, Wasserversorgung, Waldwege (Navlog), Einsatzort verschieben, what3words, iKAT und Rettungsdatenblätter
 ---
 
 # Karte
@@ -28,18 +28,20 @@ Zusätzlich kann unter [Setup → Darstellung](/einsatztablet/15_setup#darstellu
 
 ## Kartenebenen und Legende
 
-Über **„Kartenebenen"** bzw. die **„Legende"** werden einzelne Ebenen ein- und ausgeblendet. **„Alles an"** schaltet alle ein, **„Alles aus"** schaltet alle wieder aus – bis auf die Ebenen des Einsatzes (Einsatzort, Einsatzmittel, Fotos). So ist die Karte z. B. nach „Hydrant finden" mit einem Tipp wieder aufgeräumt.
+Über **„Kartenebenen"** bzw. die **„Legende"** werden einzelne Ebenen ein- und ausgeblendet. Je nach Zustand steht dort **„Alles an"** (schaltet alle ein) oder **„Alles aus"** (schaltet alle wieder aus – bis auf die Ebenen des Einsatzes: Einsatzort, Einsatzmittel, Fotos). So ist die Karte z. B. nach „Hydrant finden" mit einem Tipp wieder aufgeräumt.
 
 ![Screenshot: Einsatzkarte mit Legende, Hydranten und Waldwege-Overlay](/images/einsatztablet/12_karte.png)
 
 | Gruppe | Inhalte |
 |---|---|
 | **Einsatz** | Einsatzort, Einsatzmittel (mit Funkstatus), [Kartenformen](#kartenformen), Fotos, eigene Position, Standort (Wache) |
-| **Wasserversorgung** | Hydrant, Löschwasserteich, Löschwasserbehälter/Zisterne, Saugstelle – aus **OpenStreetMap** und, falls eingerichtet, aus **wasserkarte.info**. Über „Einzelne Typen anzeigen" lassen sich die Typen getrennt schalten |
+| **Wasserversorgung** | Hydrant, Löschwasserteich, Löschwasserbehälter/Zisterne, Saugstelle – aus **OpenStreetMap** und, falls eingerichtet, aus **wasserkarte.info**. Nutzt die Organisation wasserkarte.info, haben beide Quellen einen eigenen Schalter – so lassen sich z. B. ungepflegte OSM-Hydranten ausblenden. Über „Einzelne Typen anzeigen" lassen sich die Typen getrennt schalten |
 | **Verkehr & Wege** | Straßensperrung, Verkehr (frei / zäh / Stau) |
 | **Weitere Punkte** | Rettungspunkt, Hubschrauber-LS/LP, Feuerwache |
 
 Ein Tipp auf eine Wasserentnahmestelle zeigt Details wie Typ und Nennweite.
+
+Stimmen die OpenStreetMap-Daten in eurem Gebiet nicht, lassen sich die Wasserentnahmestellen aus OpenStreetMap unter [Setup → Darstellung](/einsatztablet/15_setup#darstellung) ganz abschalten.
 
 **Voraussetzungen in Connect:**
 - **wasserkarte.info** – die Schnittstelle muss im Connect Portal aktiviert sein: [wasserkarte.info](/connect/schnittstellen/wasserkarte)
@@ -82,6 +84,18 @@ Kartenformen werden auch auf der Karte der [Anfahrt](/einsatztablet/06_anfahrt) 
 4. **„Speichern"** – oder **„Speichern und Benutzer informieren"**, um die Beteiligten zusätzlich zu benachrichtigen.
 
 ![Screenshot: Dialog „Neue Form" mit Name, Farbe und Fahrzeugauswahl](/images/einsatztablet/35_neue_form.png)
+
+### Fläche schnell festlegen
+
+Für häufige Bereiche geht es schneller als über „Form zeichnen": **lange auf die Karte drücken** → **„Fläche hier festlegen"**.
+
+1. Unter **„Name"** die Art wählen: **Bereitstellungsraum**, **Haltepunkt**, **Patientenablage** oder **Drehleiter** – jede mit eigener Farbe
+2. Unter **„Größe"** die Kantenlänge wählen: 10 × 10 m, 20 × 20 m, **50 × 50 m** (vorausgewählt) oder 100 × 100 m. Die Fläche ist dabei schon als Vorschau auf der Karte zu sehen
+3. **„Anlegen"** – die quadratische Fläche wird sofort für alle Beteiligten angelegt
+
+Gibt es den Namen im Einsatz schon, wird automatisch durchnummeriert (z. B. „Bereitstellungsraum 2"). Direkt nach dem Anlegen lässt sich die Fläche über **„Rückgängig"** wieder entfernen. **„Individuell …"** führt mit **„Weiter"** in den gewohnten Dialog „Neue Form" mit freiem Namen, Farbe und Fahrzeugauswahl.
+
+Die Fläche ist eine normale Kartenform: Sie lässt sich wie unten beschrieben bearbeiten, verschieben und mit Fahrzeugen belegen.
 
 ### Form bearbeiten, Fahrzeuge zuweisen und löschen
 

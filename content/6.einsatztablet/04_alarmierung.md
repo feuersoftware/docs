@@ -17,7 +17,7 @@ Mit der Einstellung [„Alarm über dem Sperrbildschirm"](/einsatztablet/15_setu
 
 **iPad:** Alarme kommen per Push-Benachrichtigung. Damit die App im Hintergrund aktiv bleibt, muss der Standort mit **„Immer erlauben"** freigegeben und **„Fahrzeugposition übertragen"** eingeschaltet sein.
 
-Ein neuer Einsatz wird zusätzlich als Banner **„Neuer Einsatz"** angezeigt und – wenn eingestellt – über die [Sprachausgabe](/einsatztablet/15_setup#sprachausgabe) angesagt.
+Ein neuer Einsatz wird zusätzlich einige Sekunden lang als Banner **„Neuer Einsatz"** angezeigt und – wenn eingestellt – über die [Sprachausgabe](/einsatztablet/15_setup#sprachausgabe) angesagt. Ein Tipp auf das Banner öffnet den Einsatz, **✕** schließt es, ohne den Einsatz zu öffnen. Kam der Alarm, während die App im Hintergrund war, und ist der Einsatz beim Zurückkehren schon geöffnet, entfällt das Banner.
 
 ---
 

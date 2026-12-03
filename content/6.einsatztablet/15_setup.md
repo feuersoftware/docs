@@ -46,6 +46,8 @@ Unter **„Automatisch vorlesen"** wird festgelegt, was angesagt wird:
 | Fahrzeug zugewiesen | ein / aus |
 | Fahrzeug im Einsatz beendet | ein / aus |
 
+Zahlen in Funkrufnamen werden ausgesprochen, wie es im Funk üblich ist (z. B. „Florian Kriftel eins elf eins"). Adressen, Freitexte, Status und Stärken werden dabei nicht verändert.
+
 **„Testansage abspielen"** prüft Ausgabeweg und Lautstärke. In der Kopfzeile zeigt ein Symbol jederzeit, worüber gerade angesagt wird – ein Tipp darauf erklärt die Einstellung, z. B. wenn die Medienlautstärke auf 0 % steht.
 
 ---
@@ -66,6 +68,7 @@ Unter **„Automatisch vorlesen"** wird festgelegt, was angesagt wird:
 | **Verkehr auf Google Maps** | Zeigt die Verkehrslage auf den Google-Karten |
 | **iKAT-Schnellzugriff** | Button auf der Karte, um iKAT mit der Einsatzposition zu öffnen |
 | **ModiTech CRS (Rettungsdatenblätter)** | Button auf der Karte, um die CRS-App zu öffnen (muss installiert sein) |
+| **Wasserentnahmestellen aus OpenStreetMap** | Hydranten, Löschwasserbehälter, -teiche und Saugstellen aus OpenStreetMap auf der Karte anzeigen (Standard: an). Ausschalten, wenn die OSM-Daten in eurem Gebiet nicht stimmen – Wasserentnahmestellen aus [wasserkarte.info](/connect/schnittstellen/wasserkarte) bleiben davon unberührt |
 
 Eine Auswahl von Kartentyp oder Karten-Design direkt auf der Karte gilt nur bis zum nächsten Einsatz.
 
@@ -121,7 +124,7 @@ Die Einstellungen sind nach den Bereichen der App sortiert.
 
 | Einstellung | Beschreibung |
 |---|---|
-| **Geschlossene Einsätze anzeigen** | Button „Geschlossene Einsätze anzeigen" in der Einsatzliste (Standard: aus) |
+| **Geschlossene Einsätze anzeigen** | Button „Geschlossene Einsätze anzeigen" in der Einsatzliste (Standard: an) |
 | **Einsätze anlegen erlauben** | Button „Neuer Einsatz" in der Einsatzliste |
 | **Standort** | Nur Einsätze eines bestimmten Standorts anzeigen oder „Alle Standorte" – erscheint nur, wenn das Fahrzeug die Einsätze mehrerer Standorte sehen darf |
 
@@ -134,6 +137,16 @@ Die Einstellungen sind nach den Bereichen der App sortiert.
 | **Protokolleinträge & Lagemeldungen erlauben** | Schreiben im [Protokoll](/einsatztablet/08_protokoll) |
 | **Aufgaben verwalten erlauben** | Bereich [Aufgaben](/einsatztablet/10_aufgaben) |
 | **Einsatzberichte schreiben erlauben** | Bereich [Bericht](/einsatztablet/11_bericht_und_anhaenge) |
+
+### Protokollfilter
+
+„Welche Einträge Protokoll, Anfahrt und Übersicht zeigen."
+
+Eine Tabelle mit allen Kategorien des [Protokolls](/einsatztablet/08_protokoll#filtern) (aufklappbar bis zu den einzelnen Einträgen wie „Kartenform angelegt") und je einer Spalte für **Protokoll**, **Anfahrt** und **Übersicht**. Ein Häkchen bei **„Alle"** setzt die Zeile für alle drei Tabs. Standardmäßig zeigen alle Tabs alle Einträge.
+
+| Einstellung | Beschreibung |
+|---|---|
+| **Beim nächsten Einsatz** | **„Auf diese Auswahl zurück"** (Standard) – jeder Einsatz startet mit der Auswahl aus der Tabelle; Änderungen über den Filter-Knopf gelten nur, solange der Einsatz geöffnet ist. **„Letzten Zustand behalten"** – jeder Tab behält den Filter, der zuletzt im Einsatz eingestellt wurde; die Tabelle wird dann ausgeblendet |
 
 ### Einsatzdaten
 
@@ -153,7 +166,7 @@ Die Einstellungen sind nach den Bereichen der App sortiert.
 | Einstellung | Beschreibung |
 |---|---|
 | **Fahrzeugdaten anzeigen** | Bereich [Fahrzeugdaten](/einsatztablet/13_fahrzeug_und_maengel#fahrzeugdaten) – z. B. ausschalten, wenn das Fahrzeug kein Bordsystem hat |
-| **Mängelmeldungen anzeigen** | Bereich [Mängel](/einsatztablet/13_fahrzeug_und_maengel#mängel) |
+| **Mängelmeldungen anzeigen** | Bereich [Mängel](/einsatztablet/13_fahrzeug_und_maengel#mängel) – nur wirksam, wenn die Mängelmeldung in Connect aktiv ist |
 | **Eigenes Fahrzeug in Listen oben anzeigen** | Das eigene Fahrzeug steht in allen Listen an erster Stelle |
 | **Stärkemeldungen absenden erlauben** | Bereich [Besatzung](/einsatztablet/09_besatzung) |
 | **Funkstatus manuell setzen erlauben** | Ob am Tablet der Funkstatus gesetzt werden darf – über den [Funkstatus in der Kopfzeile](/einsatztablet/03_aufbau_und_bedienung#funkstatus-in-der-kopfzeile) und in der [Anfahrt](/einsatztablet/06_anfahrt#funkstatus) |

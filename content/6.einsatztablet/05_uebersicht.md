@@ -17,11 +17,15 @@ Die Übersicht fasst den geöffneten Einsatz auf einer Seite zusammen.
 
 ### Einsatzort
 
-Adresse mit Kartenausschnitt, aktuellem Wetter am Einsatzort, Stichwort und den **zugewiesenen Einheiten**.
+Adresse mit Kartenausschnitt, aktuellem Wetter am Einsatzort, Stichwort, Sachverhalt (Meldebild) und den **zugewiesenen Einheiten**.
 
-### Sachverhalt
+### Protokoll
 
-Meldebild bzw. Lage und darunter die laufenden Einträge aus dem [Protokoll](/einsatztablet/08_protokoll) – z. B. Lagemeldungen, Änderungen der Einsatzdaten oder neue Anhänge.
+Darunter die neuesten Einträge aus dem [Protokoll](/einsatztablet/08_protokoll) – z. B. Lagemeldungen, Änderungen der Einsatzdaten oder neue Anhänge – wie auf der [Anfahrt](/einsatztablet/06_anfahrt#protokoll).
+
+- **„Maximieren"** vergrößert die Karte auf die ganze linke Spalte; der Einsatzort wird so lange ausgeblendet. **„Karte wieder einblenden"** stellt den Ausgangszustand wieder her
+- **„Filter"** schränkt die angezeigten Einträge ein – unabhängig vom Filter im Protokoll und in der Anfahrt (siehe [Protokoll – Filtern](/einsatztablet/08_protokoll#filtern))
+- Konnten die Einträge nicht neu geladen werden, zeigt die Karte **„Stand HH:MM"** – den Zeitpunkt des zuletzt geladenen Stands. Ein Tipp darauf lädt neu
 
 ---
 
@@ -66,9 +70,9 @@ Zeigt, ob die Daten dieses Einsatzes mit anderen Standorten oder Organisationen 
 | Feld | Beschreibung |
 |---|---|
 | **Freigabe aktiv** | Teilen ein- oder ausschalten |
-| **Freigabestufe** | Organisation oder Leitstelle |
+| **Freigabestufe** | Organisation oder Leitstelle – „Leitstelle" steht nur zur Wahl, wenn die Organisation an eine Leitstelle angebunden ist |
 | **Freigabedauer** | Wie lange ab Einsatzbeginn geteilt wird |
-| **Freigegebene Daten** | Nachrichten, Protokolleinträge, Zugewiesene Einsatzmittel, Besatzung, Anhänge |
+| **Freigegebene Daten** | Nachrichten, Protokolleinträge, Zugewiesene Einsatzmittel, Besatzung (erst wählbar, wenn „Zugewiesene Einsatzmittel" angehakt ist), Anhänge, Kartenformen |
 | **Freigegeben für** | Ziele der Freigabe |
 
 Wird die Freigabe automatisch über eine Vorlage verwaltet, steht dort „Diese Freigabe wird automatisch verwaltet." Voraussetzungen und Funktionsweise: [Connect: Einsatzdaten teilen](/connect/07_einsaetze#einsatzdaten-teilen)

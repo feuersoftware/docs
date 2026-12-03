@@ -34,6 +34,7 @@ Im Fahrzeug ist das Netz nicht immer stabil. Das EinsatzTablet speichert Eingabe
 | **Namentliche Besatzung** | Braucht eine Verbindung – ohne Netz die Schnellzuweisung nutzen |
 | **Fotos und Dateien** | „Wartet auf Netz" – bleiben auf dem Tablet und werden später hochgeladen |
 | **Karte** | Bereits angesehene OpenStreetMap-Ausschnitte bleiben verfügbar; Hydranten und Waldwege werden online geladen |
+| **Protokoll** | Konnten die Einträge nicht neu geladen werden, bleiben die bisherigen stehen und sind mit **„Stand HH:MM"** markiert. Der Verbindungspunkt kann dabei grün bleiben – „Stand …" ist dann der einzige Hinweis, dass die Einträge veraltet sein können. Ein Tipp darauf lädt neu |
 
 ---
 

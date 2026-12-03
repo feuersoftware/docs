@@ -20,7 +20,20 @@ Das EinsatzTablet ist für den Einsatz **fest im Fahrzeug** gedacht: Es ist mit 
 
 Das neue EinsatzTablet ist eine **eigene App** und ersetzt nicht automatisch die bisherige App – es muss neu installiert werden.
 
-Die App steht aktuell als **öffentliche Beta** zur Verfügung:
+### Stabile Version (für den Einsatzbetrieb)
+
+Die stabile Version ist für den **Produktiveinsatz** freigegeben und gehört auf die Tablets in den Fahrzeugen:
+
+| Plattform | Download |
+|---|---|
+| **iPad – App Store** | [EinsatzTablet im App Store](https://apps.apple.com/app/idTODO-APP-STORE-ID) |
+| **Android – Google Play** | [EinsatzTablet bei Google Play](https://play.google.com/store/apps/details?id=com.feuersoftware.einsatztablet2026) |
+
+Updates kommen wie gewohnt über den App Store bzw. Google Play.
+
+### Beta (neuester Entwicklungsstand)
+
+Parallel gibt es weiterhin eine **öffentliche Beta**. Sie enthält neue Funktionen, bevor sie in die stabile Version kommen – und damit auch noch nicht ausgereifte Änderungen:
 
 | Plattform | Download |
 |---|---|
@@ -28,7 +41,11 @@ Die App steht aktuell als **öffentliche Beta** zur Verfügung:
 | **Android – Google Play** | [play.google.com/apps/testing/com.feuersoftware.einsatztablet2026](https://play.google.com/apps/testing/com.feuersoftware.einsatztablet2026) öffnen, **„Tester werden"** und die App anschließend über den Play Store installieren |
 
 ::warning
-Die Beta ist noch nicht für den Produktiveinsatz gedacht. Bitte nutzt für den Einsatzbetrieb weiterhin das bisherige EinsatzTablet, bis die stabile Version verfügbar ist.
+Die Beta ist **nicht für den Produktiveinsatz** gedacht. Nutzt sie zum Ausprobieren neuer Funktionen – z. B. bei Übungen, Dienstabenden oder auf einem Zweitgerät. Auf den Tablets im Einsatzbetrieb gehört die stabile Version.
+::
+
+::note
+Stabile Version und Beta sind **dieselbe App**. Ein Tablet erhält die Beta, solange es über TestFlight bzw. als Tester bei Google Play angemeldet ist. Zurück zur stabilen Version: unter iPadOS die App aus dem App Store neu installieren, unter Android auf der Testseite **„Test verlassen"** wählen und die App anschließend aus Google Play neu installieren.
 ::
 
 ---
@@ -37,12 +54,12 @@ Die Beta ist noch nicht für den Produktiveinsatz gedacht. Bitte nutzt für den 
 
 **Einsatz**
 - **Übersicht** – Einsatzort mit Karte und Wetter, Sachverhalt, Rückmeldungen, Einsatzdaten, HomeResQ-Objektinfos, Dokumente und Anhänge
-- **Anfahrt** – Navigation starten (Apple Karten, Google Maps oder Waze), Funkstatus setzen, Lagemeldungen der Ersteintreffenden, Stärke und alle beteiligten Einsatzmittel
-- **Karte** – OpenStreetMap oder Google Maps, Kartenformen zeichnen und Fahrzeuge Bereichen zuordnen, Wasserversorgung (OpenStreetMap und wasserkarte.info), Waldwege (Navlog), Rettungspunkte, Fotos, what3words
+- **Anfahrt** – Navigation starten (Apple Karten, Google Maps oder Waze), Funkstatus setzen, neueste Protokolleinträge und Lagemeldungen, Stärke melden und alle beteiligten Einsatzmittel – auch mehrere auf einmal hinzufügen
+- **Karte** – OpenStreetMap oder Google Maps, Kartenformen zeichnen, Flächen wie Bereitstellungsraum oder Patientenablage per langem Druck festlegen und Fahrzeuge Bereichen zuordnen, Wasserversorgung (OpenStreetMap und wasserkarte.info), Waldwege (Navlog), Rettungspunkte, Fotos, what3words
 - **Protokoll** – Protokolleinträge und Lagemeldungen lesen und schreiben
 - **Besatzung** – Stärkemeldung per Schnellzuweisung oder namentliche Besatzung mit Funktionen
 - **Aufgaben** – Einsatzaufgaben übernehmen und bearbeiten
-- **Bericht** – Einsatzdokumentation erfassen, Fotos und Dateien anhängen, Einsatzbericht als PDF
+- **Bericht** – Einsatzdokumentation erfassen, Fotos und Dateien anhängen, Einsatzbericht als PDF mit Lagekarte und Bilddokumentation
 - **Alarmieren** – Nachalarmierung nach AAO oder gezielt (optional)
 
 **Allgemein & Fahrzeug**
