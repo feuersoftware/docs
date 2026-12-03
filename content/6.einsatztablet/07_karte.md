@@ -59,7 +59,7 @@ Das **„Waldwege-Overlay (Navlog)"** zeigt Wald- und Forstwege mit ihrer Befahr
 
 Mit Kartenformen wird die Einsatzstelle in **Bereiche** gegliedert – z. B. Einsatzabschnitte, Bereitstellungsräume, eine Wasserentnahme oder eine Absperrung. Formen, die im [EinsatzManager](/einsatzmanager/05_einsatzdetails#kartenformen-zeichnen) gezeichnet wurden, erscheinen automatisch auf der Karte – und umgekehrt. Jede Form trägt ihren Namen in der gewählten Farbe.
 
-![Screenshot: Einsatzkarte mit Kartenformen „Einsatzstelle", „BR" und „Wasserentnahme"](/images/einsatztablet/32_kartenformen.png)
+![Screenshot: Einsatzkarte mit den Kartenformen „Bereitstellungsraum" und „Wasserentnahme"](/images/einsatztablet/32_kartenformen.png)
 
 Kartenformen werden auch auf der Karte der [Anfahrt](/einsatztablet/06_anfahrt) angezeigt. Über die [Legende](#kartenebenen-und-legende) lassen sich alle Formen mit dem Schalter **„Kartenformen"** ausblenden.
 
