@@ -8,7 +8,7 @@ links: []
 
 Das **EinsatzTablet** ist die Fahrzeug-App von FeuerSoftware für iPad und Android-Tablets. Es empfängt Alarmierungen, zeigt Einsatzdaten, Karte, Protokoll und die beteiligten Einsatzmittel und ermöglicht vom Fahrzeug aus Stärkemeldungen, Lagemeldungen, Fotos und Mängelmeldungen – alles live verbunden mit Connect und dem EinsatzManager.
 
-Das EinsatzTablet wurde **komplett neu entwickelt** und ersetzt die bisherige App. Die **stabile Version** ist für den Einsatzbetrieb freigegeben; daneben gibt es eine öffentliche **Beta** mit dem neuesten Entwicklungsstand (siehe [Download](/einsatztablet/01_produktuebersicht#plattformen-download)). Die Dokumentation der bisherigen App findest du unter [EinsatzTablet (alt)](/einsatztablet/alt); Hinweise zum Wechsel unter [Umstieg vom alten EinsatzTablet](/einsatztablet/17_umstieg).
+Das EinsatzTablet wurde **komplett neu entwickelt** und ersetzt die bisherige App. Es ist für den Einsatzbetrieb freigegeben und im App Store sowie bei Google Play erhältlich (siehe [Download](/einsatztablet/01_produktuebersicht#plattformen-download)). Die Dokumentation der bisherigen App findest du unter [EinsatzTablet (alt)](/einsatztablet/alt); Hinweise zum Wechsel unter [Umstieg vom alten EinsatzTablet](/einsatztablet/17_umstieg).
 
 ---
 

@@ -20,33 +20,25 @@ Das EinsatzTablet ist für den Einsatz **fest im Fahrzeug** gedacht: Es ist mit 
 
 Das neue EinsatzTablet ist eine **eigene App** und ersetzt nicht automatisch die bisherige App – es muss neu installiert werden.
 
-### Stabile Version (für den Einsatzbetrieb)
-
-Die stabile Version ist für den **Produktiveinsatz** freigegeben und gehört auf die Tablets in den Fahrzeugen:
+Das EinsatzTablet gibt es im App Store und bei Google Play:
 
 | Plattform | Download |
 |---|---|
-| **iPad – App Store** | [EinsatzTablet im App Store](https://apps.apple.com/app/idTODO-APP-STORE-ID) |
-| **Android – Google Play** | [EinsatzTablet bei Google Play](https://play.google.com/store/apps/details?id=com.feuersoftware.einsatztablet2026) |
+| **iPad** | [EinsatzTablet im App Store](https://apps.apple.com/de/app/feuersoftware-einsatztablet/id6824872110) |
+| **Android-Tablet** | [EinsatzTablet bei Google Play](https://play.google.com/store/apps/details?id=com.feuersoftware.einsatztablet2026) |
 
-Updates kommen wie gewohnt über den App Store bzw. Google Play.
+Updates kommen wie bei jeder anderen App über den App Store bzw. Google Play.
 
-### Beta (neuester Entwicklungsstand)
+### Betaversionen
 
-Parallel gibt es weiterhin eine **öffentliche Beta**. Sie enthält neue Funktionen, bevor sie in die stabile Version kommen – und damit auch noch nicht ausgereifte Änderungen:
+Vor einem Update testen wir neue Funktionen gelegentlich in einer **Beta**. Für den Einsatzbetrieb braucht ihr sie nicht – auf die Tablets in den Fahrzeugen gehört immer die App aus dem Store. Wer neue Funktionen vorab ausprobieren möchte, z. B. auf einem Zweitgerät, kann sich hier anmelden:
 
-| Plattform | Download |
+| Plattform | Beta |
 |---|---|
 | **iPad – TestFlight** | App **TestFlight** aus dem App Store installieren, dann [testflight.apple.com/join/Jr56X71k](https://testflight.apple.com/join/Jr56X71k) auf dem iPad öffnen und **„Akzeptieren"** → **„Installieren"** |
 | **Android – Google Play** | [play.google.com/apps/testing/com.feuersoftware.einsatztablet2026](https://play.google.com/apps/testing/com.feuersoftware.einsatztablet2026) öffnen, **„Tester werden"** und die App anschließend über den Play Store installieren |
 
-::warning
-Die Beta ist **nicht für den Produktiveinsatz** gedacht. Nutzt sie zum Ausprobieren neuer Funktionen – z. B. bei Übungen, Dienstabenden oder auf einem Zweitgerät. Auf den Tablets im Einsatzbetrieb gehört die stabile Version.
-::
-
-::note
-Stabile Version und Beta sind **dieselbe App**. Ein Tablet erhält die Beta, solange es über TestFlight bzw. als Tester bei Google Play angemeldet ist. Zurück zur stabilen Version: unter iPadOS die App aus dem App Store neu installieren, unter Android auf der Testseite **„Test verlassen"** wählen und die App anschließend aus Google Play neu installieren.
-::
+Zurück zur regulären App: unter iPadOS die App aus dem App Store neu installieren, unter Android auf der Testseite **„Test verlassen"** wählen und die App anschließend aus Google Play neu installieren.
 
 ---
 

@@ -10,6 +10,10 @@ minRead: 6
 navigation: false
 ---
 
+::note
+**Update vom 4. Dezember 2026:** Das neue EinsatzTablet ist inzwischen im App Store und bei Google Play verfügbar und für den Einsatzbetrieb freigegeben – siehe [Das neue EinsatzTablet ist bereit für den Einsatzbetrieb](/blog/einsatztablet-release).
+::
+
 Das EinsatzTablet begleitet viele von euch seit Jahren auf dem Fahrzeug. Jetzt ist es Zeit für den nächsten Schritt: Wir haben das **EinsatzTablet komplett neu entwickelt** – mit neuer Oberfläche, neuer technischer Basis und vielen Funktionen, die ihr euch gewünscht habt. Ab sofort steht die neue App als **öffentliche Beta** für iPad und Android-Tablets bereit, und wir laden euch herzlich zum Testen ein.
 
 ![Das neue EinsatzTablet: Übersicht eines laufenden Einsatzes](/images/blog/einsatztablet-beta-uebersicht.png)

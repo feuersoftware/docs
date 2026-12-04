@@ -29,9 +29,9 @@ Für die Aktivierung wird eine zusätzliche Lizenz benötigt (siehe [Lizenzierun
 
 ## App installieren
 
-Die **stabile Version** aus dem App Store bzw. Google Play installieren, siehe [Produktübersicht – Download](/einsatztablet/01_produktuebersicht#plattformen-download). Auf dem Gerät heißt die App **„EinsatzTablet"**.
+Die App aus dem App Store bzw. Google Play installieren, siehe [Produktübersicht – Download](/einsatztablet/01_produktuebersicht#plattformen-download). Auf dem Gerät heißt die App **„EinsatzTablet"**.
 
-> Für die Tablets im Einsatzbetrieb immer die stabile Version verwenden. Die [Beta](/einsatztablet/01_produktuebersicht#beta-neuester-entwicklungsstand) ist zum Ausprobieren neuer Funktionen gedacht.
+> Für die Tablets im Einsatzbetrieb immer die App aus dem Store verwenden. [Betaversionen](/einsatztablet/01_produktuebersicht#betaversionen) sind nur zum Ausprobieren neuer Funktionen gedacht.
 
 ---
 
