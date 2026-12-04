@@ -10,6 +10,10 @@ minRead: 5
 navigation: false
 ---
 
+::note
+**Update vom 4. Dezember 2026:** Das neue EinsatzTablet ist inzwischen im App Store und bei Google Play verfügbar und für den Einsatzbetrieb freigegeben – siehe [Das neue EinsatzTablet ist bereit für den Einsatzbetrieb](/blog/einsatztablet-release).
+::
+
 Seit dem Start der [öffentlichen Beta](/blog/einsatztablet-beta) haben viele von euch das neue EinsatzTablet ausprobiert – vielen Dank für das viele Feedback! Daraus ist ein großes Update entstanden: Die Lage lässt sich jetzt direkt am Tablet auf der Karte einzeichnen, der Funkstatus ist von jeder Ansicht aus erreichbar, und die Navigation startet in der App eurer Wahl. Hier der Überblick.
 
 ::warning

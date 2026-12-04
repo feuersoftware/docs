@@ -13,7 +13,7 @@ Die Dokumentation der bisherigen App bleibt vorerst unter [EinsatzTablet (alt)](
 
 ## So wechselt ihr
 
-1. **Neue App installieren** – das neue EinsatzTablet ist eine **eigene App** und kommt nicht als Update der bisherigen. Für den Einsatzbetrieb die **stabile Version** aus dem App Store bzw. Google Play installieren: [Produktübersicht – Download](/einsatztablet/01_produktuebersicht#plattformen-download)
+1. **Neue App installieren** – das neue EinsatzTablet ist eine **eigene App** und kommt nicht als Update der bisherigen. Die App aus dem App Store bzw. Google Play installieren: [Produktübersicht – Download](/einsatztablet/01_produktuebersicht#plattformen-download)
 2. **Berechtigungen erteilen** – die App führt beim ersten Start durch alle nötigen Berechtigungen ([Installation & Anmeldung](/einsatztablet/02_installation_und_anmeldung#berechtigungen-beim-ersten-start))
 3. **Anmelden** – mit den **bisherigen Fahrzeug-Zugangsdaten** bzw. dem QR-Code. Ein neuer Zugang ist nicht nötig
 4. **Setup einrichten** – die Einstellungen der bisherigen App werden **nicht übernommen**. Am besten einmal [Setup](/einsatztablet/15_setup) durchgehen, insbesondere Sprachausgabe, Anzeige & Filter und den Passwortschutz
