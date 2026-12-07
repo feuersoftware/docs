@@ -4,8 +4,9 @@ const { data: posts } = await useAsyncData('blog-posts', () =>
 )
 
 useSeoMeta({
-  title: 'Blog – FeuerSoftware',
-  ogTitle: 'Blog – FeuerSoftware',
+  // The site title template appends " - Feuer Software Dokumentation".
+  title: 'Blog',
+  ogTitle: 'Blog',
   description: 'Neuigkeiten und Artikel rund um FeuerSoftware Produkte.',
   ogDescription: 'Neuigkeiten und Artikel rund um FeuerSoftware Produkte.'
 })

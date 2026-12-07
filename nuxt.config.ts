@@ -2,9 +2,11 @@ export default defineNuxtConfig({
     extends: ['docus'],
     modules: ['nuxt-studio'],
     css: ['~/assets/css/main.css'],
-    // Canonical, og:url, sitemap and robots.txt are built from this URL.
+    // Canonical, og:url, sitemap and robots.txt are built from the URL;
+    // page titles end in " - <name>".
     site: {
-        url: 'https://docs.feuersoftware.com'
+        url: 'https://docs.feuersoftware.com',
+        name: 'Feuer Software Dokumentation'
     },
     nitro: {
         prerender: {
@@ -28,7 +30,7 @@ export default defineNuxtConfig({
     },
     llms: {
         domain: 'https://docs.feuersoftware.com',
-        title: 'Feuersoftware Dokumentation',
+        title: 'Feuer Software Dokumentation',
         description: 'Dokumentation für alle Feuersoftware Produkte - EinsatzMonitor, Connect, EinsatzManager, EinsatzApp, PartnerApp, EinsatzTablet, HelferApp und Tools.',
         sections: [
             {

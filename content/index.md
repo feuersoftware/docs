@@ -1,6 +1,6 @@
 ---
 seo:
-  title: Feuersoftware Dokumentation
+  title: Anleitungen für alle Produkte
   description: Dokumentation für alle Feuersoftware Produkte - EinsatzMonitor, Connect, EinsatzManager, EinsatzApp, PartnerApp, EinsatzTablet, HelferApp und Tools.
 ---
 
