@@ -18,22 +18,21 @@ Hier finden Sie Anleitungen, Konfigurationshinweise und Hilfestellungen für uns
   ---
   color: neutral
   size: xl
-  to: /einsatzmonitor
+  to: /connect/00_erste_schritte
   trailing-icon: i-lucide-arrow-right
   ---
-  Zur neuen überarbeiteten Dokumentation
+  Erste Schritte mit Connect
   :::
 
   :::u-button
   ---
   color: neutral
-  icon: i-lucide-book-open
+  icon: i-lucide-newspaper
   size: xl
-  target: _blank
-  to: https://feuersoftware.com/doku/
+  to: /blog
   variant: outline
   ---
-  Dokumentation
+  Neuigkeiten und Updates
   :::
 ::
 
@@ -63,7 +62,7 @@ Unsere Produkte
   [Connect]{.text-primary}
 
   #description
-  Verbindung und Kommunikation zwischen den verschiedenen Systemen. Die Schnittstelle für nahtlose Integration.
+  Die zentrale Verwaltungsplattform im Browser. Verwalten Sie Benutzer, Fahrzeuge, Einsätze, Termine, Alarmierung und Schnittstellen.
   :::
 
   :::u-page-feature
@@ -75,7 +74,7 @@ Unsere Produkte
   [EinsatzManager]{.text-primary}
 
   #description
-  Das zentrale Verwaltungstool für Einsätze. Planen, koordinieren und dokumentieren Sie Ihre Einsätze.
+  Das webbasierte Einsatzleitsystem. Führen Sie Einsätze, verfolgen Sie Fahrzeuge in Echtzeit und dokumentieren Sie rechtssicher.
   :::
 
   :::u-page-feature
@@ -99,7 +98,7 @@ Unsere Produkte
   [PartnerApp]{.text-primary}
 
   #description
-  Informieren deinen Partner wenn du zum Einsatz fährst.
+  Benachrichtigt den Partner einer Einsatzkraft in Echtzeit, sobald diese zum Einsatz ausrückt.
   :::
 
   :::u-page-feature
@@ -138,4 +137,51 @@ Unsere Produkte
   Weitere Hilfswerkzeuge und Utilities zur Integration verschiedenster Alarmierungswege.
   :::
 ::
+
+::u-page-section
+#title
+Schnittstellen
+
+#description
+Empfangen Sie Einsatzdaten von der Leitstelle und binden Sie weitere Systeme an Connect an.
+
+#features
+  :::u-page-feature
+  ---
+  icon: i-lucide-plug
+  to: /connect/13_schnittstellen
+  ---
+  #title
+  [Schnittstellen im Überblick]{.text-primary}
+
+  #description
+  Alle Integrationen zu Drittsystemen im Connect Portal – auf Organisations- und Standort-Ebene.
+  :::
+
+  :::u-page-feature
+  ---
+  icon: i-lucide-radio-tower
+  to: /connect/19_leitstellenanbindungen
+  ---
+  #title
+  [Leitstellenanbindungen]{.text-primary}
+
+  #description
+  So kommen Einsatzdaten automatisch von der Leitstelle nach Connect – alle verfügbaren Anbindungen.
+  :::
+
+  :::u-page-feature
+  ---
+  icon: i-lucide-code
+  to: /connect/schnittstellen/public_api
+  ---
+  #title
+  [Öffentliche Connect API]{.text-primary}
+
+  #description
+  Binden Sie eigene Systeme an, erstellen Sie Einsätze und übermitteln Sie Fahrzeugstatus – mit API-Token und Swagger-Dokumentation.
+  :::
+::
+
+:blog-teaser
 

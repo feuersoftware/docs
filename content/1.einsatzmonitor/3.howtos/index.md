@@ -1,7 +1,6 @@
 ---
 title: HowTos
 description: Anleitungen und Tipps für den täglichen Einsatz des EinsatzMonitors
-source: "https://feuersoftware.com/doku/ (Category: HowTos)"
 ---
 
 

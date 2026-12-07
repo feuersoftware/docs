@@ -1,7 +1,6 @@
 ---
 title: EinsatzMonitor
 description: Dokumentation für den EinsatzMonitor - Das zentrale Anzeigesystem für Einsatzinformationen
-source: "https://feuersoftware.com/doku/?top-category=einsatzmonitor"
 ---
 
 

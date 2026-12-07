@@ -1,7 +1,6 @@
 ---
 title: Installation
 description: Installationsanleitungen und Systemvoraussetzungen für den EinsatzMonitor
-source: "https://feuersoftware.com/doku/ (Category: Installation)"
 ---
 
 
