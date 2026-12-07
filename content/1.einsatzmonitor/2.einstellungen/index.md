@@ -1,7 +1,6 @@
 ---
 title: Einstellungen
 description: Konfiguration der verschiedenen Module und Ansichten des EinsatzMonitors
-source: "https://feuersoftware.com/doku/ (Category: Einstellungen)"
 ---
 
 
