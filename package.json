@@ -6,13 +6,13 @@
   },
   "dependencies": {
     "@nuxt/eslint": "^1.17.0",
-    "@nuxt/fonts": "^0.14.0",
-    "@nuxt/icon": "^2.5.1",
-    "@nuxt/ui": "^4.11.1",
-    "better-sqlite3": "^12.11.1",
-    "docus": "^5.13.0",
-    "nuxt": "^4.5.2",
-    "nuxt-studio": "^1.7.0",
-    "tailwindcss": "^4.3.3"
+    "@nuxt/fonts": "^1.2.2",
+    "@nuxt/icon": "^2.6.5",
+    "@nuxt/ui": "^4.13.1",
+    "better-sqlite3": "^13.2.0",
+    "docus": "^5.15.1",
+    "nuxt": "^4.7.1",
+    "nuxt-studio": "^1.8.2",
+    "tailwindcss": "^4.3.5"
   }
 }
