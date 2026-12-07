@@ -6,7 +6,7 @@ export default defineAppConfig({
   docus: {
     name: 'FeuerSoftware',
     description: 'Dokumentation für alle FeuerSoftware Produkte',
-    url: 'https://docsv2.feuersoftware.com',
+    url: 'https://docs.feuersoftware.com',
     locale: 'de'
   },
   header: {

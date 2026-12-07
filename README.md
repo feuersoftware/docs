@@ -4,7 +4,7 @@
 
 Diese Repository enthält die offizielle Dokumentation für die gesamte FeuerSoftware Produktpalette, einschließlich EinsatzMonitor, Connect, EinsatzManager, EinsatzApp, PartnerApp, EinsatzTablet, HelferApp und Tools.
 
-Die live Dokumentation ist verfügbar unter: **[https://docsv2.feuersoftware.com/](https://docsv2.feuersoftware.com/)**
+Die live Dokumentation ist verfügbar unter: **[https://docs.feuersoftware.com/](https://docs.feuersoftware.com/)**
 
 ---
 
@@ -14,7 +14,7 @@ Die live Dokumentation ist verfügbar unter: **[https://docsv2.feuersoftware.com
 
 This repository contains the official documentation for the entire FeuerSoftware product range, including EinsatzMonitor, Connect, EinsatzManager, EinsatzApp, PartnerApp, EinsatzTablet, HelferApp, and Tools.
 
-The live documentation is available at: **[https://docsv2.feuersoftware.com/](https://docsv2.feuersoftware.com/)**
+The live documentation is available at: **[https://docs.feuersoftware.com/](https://docs.feuersoftware.com/)**
 
 ---
 

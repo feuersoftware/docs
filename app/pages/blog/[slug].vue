@@ -17,6 +17,9 @@ if (!post.value) {
 }
 
 useSeoMeta({
+  // The blog is not part of the documentation: no " - Feuer Software Dokumentation".
+  titleTemplate: '%s - Feuer Software',
+  ogSiteName: 'Feuer Software',
   title: post.value?.seo?.title || post.value?.title,
   ogTitle: post.value?.seo?.title || post.value?.title,
   description: post.value?.seo?.description || post.value?.description,
