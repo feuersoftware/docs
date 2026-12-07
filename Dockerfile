@@ -7,7 +7,12 @@
 # "Cannot find module '/app/.output/server/index.mjs'". Node 26 is not affected.
 # The full Debian image (glibc, build tooling) also keeps native addons such as
 # better-sqlite3 and sharp on the well-trodden prebuilt-binary path.
-FROM node:26 AS builder
+#
+# Both stages are pinned to one exact Node.js release and Debian variant, by digest,
+# so every build (PR check and deploy) runs on the same bytes. Node 26 is the Active
+# LTS line (maintenance from 2027-10-20, end of life 2029-04-30). Dependabot's weekly
+# docker update moves tag and digest forward; keep builder and runner in step.
+FROM node:26.14.0-trixie@sha256:7cac8c49096be811e6fd4b965ace0998580f863837b09ad882cc236c461ac48a AS builder
 
 WORKDIR /app
 
@@ -36,9 +41,9 @@ RUN test -f .output/server/index.mjs
 
 # ---- Runtime stage -----------------------------------------------------------
 # Only Nitro's self-contained output is shipped. The image must match the
-# builder's Node major and libc (glibc), because .output/server/node_modules
-# contains native addons compiled against them.
-FROM node:26-slim AS runner
+# builder's Node release and libc (glibc, same Debian variant), because
+# .output/server/node_modules contains native addons built for them.
+FROM node:26.14.0-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS runner
 
 WORKDIR /app
 
