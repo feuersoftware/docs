@@ -40,12 +40,11 @@ Der Wechsel zwischen Organisationsansicht und den einzelnen Standorten erfolgt �
 | [Infoboard](/connect/09_infoboard) | Informationsaushänge verwalten |
 | [Mängelmeldungen](/connect/10_defektberichte) | Mängelmeldungen erfassen und verwalten |
 | [Alarmierung](/connect/11_alarmierung) | Stichwörter, Alarmgruppen, AAO, Dynamische Regeln |
-| [Organisationseinstellungen](/connect/12_organisationseinstellungen) | Allgemein, Lizenzen, Einsätze, HelferApp, Datenlöschung |
+| [Organisationseinstellungen](/connect/12_organisationseinstellungen) | Allgemein, Lizenzen, Einsätze, Einsatzdaten teilen, HelferApp, Datenlöschung |
 | [Dateispeicher & Anhänge](/connect/23_dateispeicher) | Connect Storage, eigene Nextcloud, Speicherzuordnung und Anhänge |
 | [Schnittstellen](/connect/13_schnittstellen) | Alle Integrationen auf Organisations- und Standort-Ebene |
 | [Leitstellenanbindungen](/connect/19_leitstellenanbindungen) | Einsatzdaten von der Leitstelle empfangen – alle verfügbaren Anbindungen |
 | [Verfügbarkeiten](/connect/16_verfuegbarkeiten) | Verfügbarkeitsstatus der Einsatzkräfte verwalten und auswerten |
-| [Statistik-Monitor](/connect/17_statistik_monitor) | Verfügbarkeitsstatistiken als öffentliche Webseite darstellen |
 | [Benutzer-Tools](/connect/18_benutzer_tools) | Benutzerdaten exportieren, importieren und per API steuern |
 | [Häufige Fragen (FAQ)](/connect/15_haeufige_fragen) | Schnelle Antworten auf die häufigsten Fragen |
 | [Datenschutz & DSGVO](/connect/22_datenschutz) | AVV, TOMs und Datenschutzerklärung |

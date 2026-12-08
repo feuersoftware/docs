@@ -297,7 +297,7 @@ Gibt alle Nachrichten eines Einsatzes zurück.
 
 #### `POST /interfaces/public/operation/{operationIdOrNumber}/message`
 
-Erstellt eine neue Nachricht zu einem Einsatz. Erfordert Rolle `InterfacePublic`.
+Erstellt eine neue Nachricht zu einem Einsatz. Möglich mit `InterfacePublic` und `InterfacePublicOrganization`.
 
 | Feld | Typ | Beschreibung |
 |---|---|---|

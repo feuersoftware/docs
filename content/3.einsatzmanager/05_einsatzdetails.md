@@ -34,6 +34,7 @@ Die Kopfzeile zeigt:
 - **Laufzeit** (bei aktiven Einsätzen in Echtzeit)
 - **Live-Status-Badge** (Verbindungsstatus)
 - Schaltfläche **„Bearbeiten"** zum Öffnen der Bearbeitungsseite
+- **„Ihr seht auch: …"** mit den Standorten, deren Einsatzdaten geteilt werden, und der Zahl offener Fragen, wenn der Einsatz über [Einsatzdaten teilen](#einsatzdaten-teilen) verbunden ist. Ein Klick springt zum Abschnitt „Bei diesem Einsatz". Auf kleineren Bildschirmen erscheinen nur Symbol und Zahl.
 
 ---
 
@@ -167,6 +168,8 @@ Protokolleinträge zeigen zusätzlich, aus welcher Anwendung sie stammen: **Eins
 
 Über den Reiter **„Bericht"** in der Einsatzdetailseite kann das Protokoll als PDF heruntergeladen werden. Welche Seiten der Bericht enthält (Einsatzdaten, ergänzende Informationen, Fahrzeugbesatzung, Lagemeldungen, Protokoll), wird zentral in den **Organisationseinstellungen im Connect-Portal** festgelegt.
 
+Für die Protokollseite des Berichts lässt sich auswählen, welche Ereignisarten enthalten sind. Standardmäßig ausgewählt sind Änderungen der Besatzung, Anlegen, Ändern, Abbrechen und Beenden des Einsatzes, übermittelte Lagemeldungen und **manuelle Protokolleinträge**. Die Auswahl merkt sich der Browser. Eine früher gespeicherte Auswahl wurde mit dem Update einmal auf diesen Standard zurückgesetzt.
+
 #### Vollständigkeits-Check und Assistent
 
 Der Reiter zeigt zunächst eine Statusübersicht: Für jedes berichtsrelevante Feld sowie für jedes zugeordnete Fahrzeug ohne eingetragene Besatzung erscheint eine grüne (vorhanden) oder orange (fehlt) Kachel. Fehlen Pflichtangaben, kann über die Schaltfläche **„Einsatzdaten vervollständigen"** ein Assistent gestartet werden, der Schritt für Schritt durch alle offenen Punkte führt:
@@ -212,6 +215,8 @@ Im Meldungsbereich werden **Lagemeldungen** (Status Reports) erfasst und verwalt
 | Übermittelt | Empfang bestätigt |
 
 Jede Meldung enthält Zeitstempel, Ersteller und Übermittlungshistorie.
+
+**Lagemeldungen vom EinsatzTablet** bleiben wie im EinsatzManager geschriebene Meldungen gelb („Offen"), bis jemand sie mit **„Übermittelt"** als an die Leitstelle weitergegeben markiert. Bisher erschienen sie sofort als übermittelt. Dadurch werden auch ältere Tablet-Meldungen, die nie übermittelt wurden, jetzt als offen angezeigt.
 
 ---
 
@@ -295,13 +300,40 @@ Standardmäßig wird der Einsatz nach der im Connect-Portal hinterlegten **AAO (
 
 ## Einsatzdaten teilen
 
-Über die Schaltfläche **„Einsatzdaten teilen"** im Kopfbereich der Einsatzdetailseite können Fahrzeuge, Besatzung, Lagemeldungen, Protokoll, Einsatzanhänge und Kartenformen live mit anderen Standorten oder Organisationen ausgetauscht werden – z. B. wenn mehrere Feuerwehren mit derselben Einsatznummer zum gleichen Ereignis alarmiert wurden. Offene eingehende Verbindungsanfragen werden als roter Zähler auf der Schaltfläche angezeigt; eine aktive Freigabe zusätzlich als Badge in der Kopfzeile.
+Wurden weitere Einheiten mit derselben Einsatznummer alarmiert, zeigt die Einsatzdetailseite, wer noch beim Einsatz ist und was ihr voneinander seht. Ausgetauscht werden können Fahrzeuge, Besatzungsstärke, Lagemeldungen, Protokolleinträge, Anhänge und Kartenbereiche, live und ohne Neuladen.
 
-> **Voraussetzung:** Die Schaltfläche ist nur sichtbar, wenn die Funktion **„Einsatzdaten teilen"** zuvor durch den **Feuersoftware Support** für die Organisation freigeschaltet wurde.
+Im Einsatz wird nichts eingestellt: Welche Daten wie lange geteilt werden, kommt aus der Einrichtung im Portal unter [Organisationseinstellungen → Einsatzdaten teilen](/connect/12_organisationseinstellungen#einsatzdaten-teilen). Namen der Besatzung werden nie geteilt.
 
-Wird eine Freigabe eingerichtet, angenommen, geändert oder beendet, aktualisiert sich die Seite automatisch – ohne Neuladen – und es erscheint kurz der Hinweis **„Die Einsatz-Freigabe wurde geändert"**. Geteilte Fahrzeuge, Protokolleinträge, Lagemeldungen, Anhänge und Kartenformen erscheinen bzw. verschwinden sofort.
+### Kopfzeile
 
-Konfiguration, Freigabekriterien (gleiche Einsatznummer, beidseitige Bestätigung) und die automatische Freigabe per Vorlage sind ausführlich beschrieben unter [Connect: Einsätze – Einsatzdaten teilen](/connect/07_einsaetze#einsatzdaten-teilen).
+**„Ihr seht auch: …"** nennt die Standorte, mit denen ihr gerade austauscht, und die Zahl offener Fragen. Ein Klick springt zum Abschnitt „Bei diesem Einsatz".
+
+### Abschnitt „Bei diesem Einsatz"
+
+In der rechten Spalte steht unter **„Bei diesem Einsatz"** jede Einheit, die ebenfalls mit dieser Einsatznummer alarmiert wurde, mit einem Satz zum Stand und höchstens einer Aktion:
+
+| Stand | Anzeige | Aktion |
+|---|---|---|
+| Ihr tauscht aus | „Ihr seht gegenseitig …" (bei automatischem Teilen mit dem Zusatz „Automatisch, wie im Portal eingerichtet") | **„Nicht mehr austauschen"** (unter „Mehr") |
+| Die andere Einheit fragt | „… fragt, ob ihr gegenseitig … sehen wollt." | **„Ja, austauschen"** oder **„Nein"** (gilt nur für diesen Einsatz) |
+| Ihr habt gefragt | „Wartet auf Antwort von …" | **„Zurückziehen"** |
+| Ihr habt abgelehnt | „Ihr habt um … Nein gesagt." | **„Doch austauschen"** |
+| Die andere Einheit hat abgelehnt | „Möchte bei diesem Einsatz nichts austauschen." | – |
+| Kein Austausch | „Ihr seht nichts von …" | **„… fragen"** |
+
+Die erste offene Frage erscheint als Karte mit Ja und Nein. Statt Bestätigungsdialogen erscheint nach jeder Aktion unten links ein Hinweis mit **„Rückgängig"**.
+
+Ein **„Nein"** wird gespeichert: Die Frage verschwindet auf allen Geräten, und die andere Einheit kann bei diesem Einsatz nicht erneut fragen. Mit „Doch austauschen" lässt sich das Nein später zurücknehmen.
+
+### Was andere von euch sehen
+
+Der eingeklappte Bereich **„Was andere von euch sehen"** nennt die Datenarten, die ihr teilt. Über **„Für diesen Einsatz ändern"** öffnet sich der Dialog, in dem sich Daten und Ziele nur für diesen Einsatz anpassen lassen. Nach Einsatzende bleibt nur dieser Bereich, und nur wenn geteilt wurde.
+
+### Geteilte Inhalte
+
+Fahrzeuge, zugeteilte Einheiten, Anhänge, Kartenbereiche, Protokolleinträge und Lagemeldungen von anderen Einheiten tragen das Kennzeichen **„von {Standort}"**. Wird das Teilen eingerichtet, angenommen, geändert oder beendet, aktualisiert sich die Seite automatisch und es erscheint kurz der Hinweis **„Geteilte Einsatzdaten aktualisiert"**.
+
+Freigabekriterien (gleiche Einsatznummer, beide Seiten wählen einander aus) sind beschrieben unter [Connect: Einsätze – Einsatzdaten teilen](/connect/07_einsaetze#einsatzdaten-teilen).
 
 ---
 
