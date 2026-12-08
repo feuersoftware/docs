@@ -50,7 +50,7 @@ Nach dem Anlegen erscheint der neue Standort im Standort-Dropdown und kann indiv
 Hier werden externe Ressourcen (z. B. Leitstellen-Einheiten) dem Standort zugeordnet. Diese Zuordnung ist relevant für die Leitstellen-Integration.
 
 ### Einsätze
-Konfiguration, wie Einsätze für diesen Standort verwaltet werden – z. B. ob Einsatz-Sharing mit anderen Standorten aktiviert ist.
+Hier wird die **eigene Regel des Standorts** für das [Teilen von Einsatzdaten](/connect/12_organisationseinstellungen#einsatzdaten-teilen) bearbeitet. Sie ersetzt für diesen Standort die Regel der Organisation vollständig. Wird in den Organisationseinstellungen die geführte Einrichtung gespeichert, werden eigene Standortregeln überschrieben.
 
 ---
 

@@ -201,8 +201,6 @@ Wenn Einsatz-Sharing aktiviert ist, können Einsätze eines Standorts für ander
 
 ## Einsatzdaten teilen
 
-> **Wichtig:** Diese Funktion muss aktuell noch **individuell durch den Feuersoftware Support** für die jeweilige Organisation freigeschaltet werden. Ohne Freischaltung ist weder die Schaltfläche **„Einsatzdaten teilen"** in der Einsatz-Detailansicht noch der zugehörige Bereich in den Organisationseinstellungen sichtbar. Für eine Aktivierung bitte an [info@feuersoftware.com](mailto:info@feuersoftware.com) wenden. Damit zwei Organisationen tatsächlich Daten austauschen können, muss die Funktion bei **beiden Organisationen** freigeschaltet sein.
-
 „Einsatzdaten teilen" (auch Einsatzdatenfreigabe genannt) ermöglicht den **Echtzeit-Austausch von Einsatzinformationen zwischen verschiedenen Standorten oder Organisationen** – z. B. wenn eine Leitstelle mehrere Feuerwehren zum selben Ereignis alarmiert und die beteiligten Kräfte gegenseitig über Fahrzeuge, Besatzung, Lagemeldungen und Protokolleinträge informiert bleiben sollen, ohne dass Daten doppelt gepflegt werden müssen.
 
 Anders als beim oben beschriebenen **Einsatz-Sharing** (reine Sichtbarkeit von Einsätzen zwischen Standorten derselben Organisation) werden hier gezielt **einzelne Datentypen** eines Einsatzes mit **frei wählbaren** Standorten oder ganzen Organisationen ausgetauscht – auch über Organisationsgrenzen hinweg.
@@ -213,8 +211,7 @@ Zwei Einsätze können nur miteinander verbunden werden, wenn sie:
 
 - die **identische Einsatznummer** besitzen (i. d. R. von der Leitstelle vergeben),
 - beide noch **aktiv** sind (nicht abgeschlossen),
-- nicht älter als **30 Tage** sind,
-- jeweils zu einer Organisation gehören, für die **„Einsatzdaten teilen" freigeschaltet** ist.
+- nicht älter als **30 Tage** sind.
 
 Ohne Einsatznummer ist eine Freigabe nicht möglich.
 
@@ -230,7 +227,7 @@ Ohne Einsatznummer ist eine Freigabe nicht möglich.
 |---|---|
 | **Aktiviert** | Schaltet die Freigabe für diesen Einsatz ein |
 | **Ebene** | **Organisation** – nur Standorte der eigenen Organisation kommen als Ziel infrage. **Leitstelle** – zusätzlich alle Organisationen derselben Leitstelle (nur verfügbar, wenn eine Leitstellenanbindung besteht) |
-| **Freigegebene Daten** | Zugewiesene Fahrzeuge, Besatzung (nur zusammen mit Fahrzeugen wählbar), Lagemeldungen, Protokoll, Einsatzanhänge, Kartenformen |
+| **Freigegebene Daten** | Zugewiesene Fahrzeuge, Besatzung (nur die Stärke, ohne Namen; nur zusammen mit Fahrzeugen wählbar), Lagemeldungen, Protokoll (nur von Hand geschriebene Einträge), Einsatzanhänge, Kartenformen |
 | **Freigabedauer** | 1 / 2 / 6 / 12 / 24 Stunden ab Einsatzbeginn – danach endet die Freigabe automatisch |
 | **Zielstandorte** | Auswahl der Standorte bzw. Organisationen, mit denen der Einsatz verbunden werden soll (Vorschlagsliste basiert auf Einsätzen mit gleicher Einsatznummer, siehe unten) |
 
@@ -246,11 +243,25 @@ Eine Verbindung zwischen zwei Einsätzen muss von **beiden Seiten** bestätigt w
 
 Der Verbindungsstatus jedes Ziels wird direkt in der Zielliste angezeigt: *Keine Verbindung*, *Eingehende Anfrage*, *Ausgehende Anfrage* oder *Verbunden*.
 
-> Im EinsatzManager wird auf der Schaltfläche „Einsatzdaten teilen" zusätzlich die Anzahl offener eingehender Anfragen als roter Zähler angezeigt.
+### Anfrage ablehnen
+
+Eine eingehende Anfrage kann im **EinsatzManager** mit **„Nein"** abgelehnt werden. Das „Nein" wird gespeichert:
+
+- Die Frage verschwindet auf allen Geräten, auch in älteren Versionen der Apps.
+- Die anfragende Seite sieht „Möchte bei diesem Einsatz nichts austauschen" und kann für diesen Einsatz nicht erneut fragen.
+- Wer abgelehnt hat, kann es sich später anders überlegen und doch austauschen.
+
+Wie das im EinsatzManager aussieht: [EinsatzManager: Einsatzdetails – Einsatzdaten teilen](/einsatzmanager/05_einsatzdetails#einsatzdaten-teilen).
+
+### Welche Daten bei einer Anfrage im Einsatz geteilt werden
+
+Wird erst im Einsatz gefragt oder einer Anfrage zugestimmt, gelten **Datenarten und Höchstdauer aus der Einrichtung im Portal** (Regel des Standorts, sonst der Organisation). Das gilt auch, wenn dort „Nur von Fall zu Fall" eingerichtet ist.
 
 ### Automatische Freigabe per Vorlage
 
-Damit die Freigabe nicht für jeden Einsatz manuell eingerichtet werden muss, kann eine **Vorlage** auf Standort- oder Organisationsebene hinterlegt werden (Standort-Vorlage hat Vorrang). Neue Einsätze mit passender Einsatznummer werden dann automatisch verbunden, sofern die Gegenseite ebenfalls eine passende aktive Vorlage besitzt. Details zur Einrichtung der Vorlage: [Organisationseinstellungen → Einsatzdaten teilen](/connect/12_organisationseinstellungen#einsatzdaten-teilen--vorlage-für-die-automatische-freigabe).
+Damit nicht in jedem Einsatz gefragt werden muss, wird das Teilen einmal in den [Organisationseinstellungen → Einsatzdaten teilen](/connect/12_organisationseinstellungen#einsatzdaten-teilen) eingerichtet. Neue Einsätze mit derselben Einsatznummer werden dann automatisch verbunden.
+
+> **Beide Seiten müssen einander auswählen.** Automatisch verbunden wird nur, wenn die Einrichtung **beider** Standorte bzw. Organisationen auf die jeweils andere Seite zeigt. Wählt nur eine Seite die andere aus, wird **nichts** verbunden. Das Ergebnis hängt nicht davon ab, wer zuerst alarmiert wird. Auch zwei gleichzeitig alarmierte Standorte werden zuverlässig verbunden.
 
 Automatisch übernommene Einstellungen sind im Dialog entsprechend gekennzeichnet und können bei Bedarf für den einzelnen Einsatz überschrieben werden.
 
@@ -260,4 +271,4 @@ Die Freigabe endet automatisch nach Ablauf der **Freigabedauer** oder wenn der E
 
 ### Im EinsatzManager
 
-Die gleiche Funktion steht mit identischem Funktionsumfang auch im **EinsatzManager** zur Verfügung, siehe [EinsatzManager: Einsatzdetails](/einsatzmanager/05_einsatzdetails#einsatzdaten-teilen).
+Im **EinsatzManager** zeigt die Einsatzdetailseite in Sätzen, wer noch beim selben Einsatz ist und was man voneinander sieht, und stellt offene Anfragen als Ja/Nein-Frage. Siehe [EinsatzManager: Einsatzdetails – Einsatzdaten teilen](/einsatzmanager/05_einsatzdetails#einsatzdaten-teilen).

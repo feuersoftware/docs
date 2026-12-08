@@ -101,7 +101,7 @@ Benutzer in der Liste antippen → **„Bearbeiten"**. Die Detailansicht hat meh
 ![Screenshot: Benutzer – Tab Geräte](/images/connect/04_benutzer_tab_geraete.png)
 
 - Übersicht aller verbundenen Geräte (EinsatzApp und PartnerApp)
-- Geräte können hier entfernt werden
+- Geräte können hier entfernt werden. Beim Entfernen eines EinsatzApp-Geräts wird auch dessen Anmeldung beendet. Ab EinsatzApp-Version **2026.12.6** meldet sich die App auf dem Gerät dann ab, statt sich beim nächsten Start neu zu registrieren. Ältere App-Versionen können bis zu 7 Tage angemeldet bleiben.
 
 ### Tab: Rollen
 

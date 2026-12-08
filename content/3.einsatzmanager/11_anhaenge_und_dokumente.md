@@ -79,13 +79,13 @@ Ein Klick auf den Dateinamen oder das Vorschaubild öffnet die **Vorschau** (Bil
 
 ### Geteilte Anhänge
 
-Ist der Einsatz über [Einsatzdaten teilen](/einsatzmanager/05_einsatzdetails#einsatzdaten-teilen) mit einem Einsatz eines anderen Standorts bzw. einer anderen Organisation verbunden und ist dort der Datentyp **„Einsatzanhänge"** freigegeben, erscheinen auch deren Anhänge – gekennzeichnet mit **„Geteilt von {Standort}"**. Geteilte Anhänge können angesehen und heruntergeladen, aber nicht verändert oder gelöscht werden.
+Ist der Einsatz über [Einsatzdaten teilen](/einsatzmanager/05_einsatzdetails#einsatzdaten-teilen) mit einem Einsatz eines anderen Standorts bzw. einer anderen Organisation verbunden und ist dort der Datentyp **„Einsatzanhänge"** freigegeben, erscheinen auch deren Anhänge – gekennzeichnet mit **„von {Standort}"**. Geteilte Anhänge können angesehen und heruntergeladen, aber nicht verändert oder gelöscht werden.
 
 ### Aktualisierung
 
-Neue Anhänge anderer Benutzer werden in der Anhang-Liste und auf der Karte nach dem **Neuladen der Seite** angezeigt. Der zugehörige Protokolleintrag erscheint dagegen sofort (siehe unten).
+Neue Anhänge erscheinen in der Anhang-Liste und auf der Karte **sofort, ohne Neuladen**, auch wenn andere Benutzer sie hinzufügen. Der zugehörige Protokolleintrag erscheint ebenfalls sofort (siehe unten).
 
-**Geteilte Anhänge** eines verbundenen Einsatzes werden dagegen automatisch nachgeladen: Fügt der Partner einen Anhang hinzu, aktualisiert sich die Liste ohne Neuladen und es erscheint kurz der Hinweis **„Geteilte Anhänge aktualisiert"**.
+**Geteilte Anhänge** eines verbundenen Einsatzes werden ebenfalls automatisch nachgeladen; dabei erscheint kurz der Hinweis **„Geteilte Anhänge aktualisiert"**.
 
 ---
 

@@ -87,7 +87,9 @@ Neue Aufgaben können auf zwei Wegen angelegt werden:
 1. In der mittleren Spalte der Einsatzdetailseite das Eingabefeld auf den Modus **„Aufgabe"** umschalten
 2. Beschreibung eingeben
 3. Optional: Person für die Zuweisung auswählen
-4. Eintrag absenden – die Aufgabe wird sofort angelegt
+4. Eintrag absenden – die Aufgabe wird sofort angelegt. Der Protokolleintrag zur neuen Aufgabe nennt auch die zugewiesene Person.
+
+Neue und geänderte Aufgaben erscheinen sofort, ohne Neuladen, im EinsatzManager und auf dem EinsatzTablet.
 
 ![Screenshot: Aufgabe-Erstellungsformular (Modal)](/images/einsatzmanager/10_aufgaben_erstellen.png)
 

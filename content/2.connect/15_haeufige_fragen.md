@@ -113,7 +113,7 @@ Wenn ein Einsatzupdate über die Leitstellen-Schnittstelle eingeht, können Feld
 
 ### Kann ich Einsatzdaten automatisch mit mehreren Organisationen teilen?
 
-Ja. In der Vorlage für „Einsatzdaten teilen" kann als **Zielorganisation** zwar nur eine Organisation gewählt werden, damit sind aber alle ihre Standorte abgedeckt. Weitere Organisationen werden erreicht, indem ihre Standorte zusätzlich unter **Zielstandorte** ausgewählt werden. Bei der Ebene **Leitstelle** müssen die eigenen Standorte ebenfalls unter Zielstandorte ausgewählt werden, wenn sie untereinander Daten austauschen sollen. Die Partnerorganisationen benötigen eine passende Vorlage in Gegenrichtung. Details und ein Beispiel: [Organisationseinstellungen → Einsatzdaten teilen](/connect/12_organisationseinstellungen#zielorganisation-und-zielstandorte-kombinieren).
+Ja. In der geführten Einrichtung unter **Organisationseinstellungen → Einsatzdaten teilen** das Ziel **„Mit Nachbarorganisationen teilen"** wählen und im Schritt **Beteiligte** alle gewünschten Organisationen derselben Leitstelle auswählen. Verbunden wird nur, wenn **jede dieser Organisationen** die eigene Organisation ebenfalls ausgewählt hat. Details: [Organisationseinstellungen → Einsatzdaten teilen](/connect/12_organisationseinstellungen#einsatzdaten-teilen).
 
 ---
 

@@ -21,9 +21,15 @@ Die Organisationseinstellungen sind ausschließlich auf **Organisations-Ebene** 
 | **Sprache** | Standard-Sprache des Portals (Deutsch / Englisch) |
 | **Leitstellen-Name** | Name der zuständigen Leitstelle (wird in der App angezeigt) |
 | **Standard-Verfügbarkeit** | Welcher Verfügbarkeitsstatus beim ersten Login eines Nutzers voreingestellt ist |
-| **Unwetterwarnungen-Anbieter** | Anbieter für Unwetterwarnungen (z. B. Deutscher Wetterdienst) |
-| **Unwetterwarnungen-Region** | Geografische Region für die Unwetterwarnung |
+| **Land (Unwetterwarnungen)** | Land, aus dem die Unwetterwarnungen kommen. Aktuell steht nur **Deutschland (Deutscher Wetterdienst)** zur Auswahl |
+| **Unwetterregion** | Geografische Region für die Unwetterwarnung |
 | **Partner-Modus** | Ob die PartnerApp für diese Organisation aktiviert ist |
+
+Welche Datenquellen Connect für Unwetterwarnungen nutzt, steht im Portal im Impressum unter **„Datenquellen Unwetterwarnungen"**.
+
+### Organisation löschen
+
+Am Ende der Seite **Allgemein** lässt sich die gesamte Organisation mit allen zugehörigen Daten dauerhaft löschen. Zur Bestätigung muss der Name der Organisation eingegeben werden. Der Vorgang ist **nicht umkehrbar**; eine gelöschte Organisation lässt sich nicht wiederherstellen.
 
 ---
 
@@ -195,46 +201,115 @@ Konfiguriert, bei welchen Änderungen an einem laufenden Einsatz eine Push-Benac
 
 > **Hinweis:** Deaktivierte Typen lösen keine Push-Benachrichtigung aus — die Änderung wird jedoch weiterhin im Einsatz gespeichert und im Einsatzprotokoll vermerkt.
 
-### Einsatzdaten teilen – Vorlage für die automatische Freigabe
+---
+
+## Einsatzdaten teilen
+
+**Organisationseinstellungen → Einsatzdaten teilen**
 
 ![Screenshot: Organisationseinstellungen – Einsatzdaten teilen](/images/connect/12_org_einsatzdaten_teilen.png)
 
-> **Wichtig:** Dieser Bereich ist nur sichtbar, wenn die Funktion **„Einsatzdaten teilen"** zuvor durch den **Feuersoftware Support** für die Organisation freigeschaltet wurde. Ohne diese Freischaltung fehlt der Abschnitt vollständig – wende dich für eine Aktivierung an [info@feuersoftware.com](mailto:info@feuersoftware.com).
+Werden mehrere Einheiten mit derselben Einsatznummer alarmiert, sieht jede, was die anderen tun: Fahrzeuge, Besatzungsstärke, Lagemeldungen und mehr, live im EinsatzManager und auf dem EinsatzTablet. Auf dieser Seite wird einmal für die ganze Organisation festgelegt, mit wem automatisch geteilt wird. Pro Standort muss nichts eingerichtet werden. Wie das Teilen im Einsatz abläuft, ist unter [Einsätze → Einsatzdaten teilen](/connect/07_einsaetze#einsatzdaten-teilen) beschrieben.
 
-Mit **Einsatzdaten teilen** können Einsatzinformationen (Fahrzeuge, Besatzung, Lagemeldungen, Protokoll) live mit anderen Standorten oder Organisationen ausgetauscht werden, sofern zu einem Einsatz die **gleiche Einsatznummer** vorliegt – z. B. wenn eine Leitstelle mehrere Feuerwehren mit derselben Einsatznummer alarmiert. Die vollständige Funktionsweise ist unter [Einsätze → Einsatzdaten teilen](/connect/07_einsaetze#einsatzdaten-teilen) beschrieben.
+### Startseite
 
-Hier wird eine **Vorlage** hinterlegt, die automatisch auf jeden neu angelegten Einsatz angewendet wird, sodass die Freigabe nicht für jeden Einsatz einzeln konfiguriert werden muss.
+Solange nichts eingerichtet ist, erklärt die Startseite die Funktion und zeigt die Voraussetzung: **Die Leitstelle liefert Einsatznummern.** Connect erkennt einen gemeinsamen Einsatz an derselben Einsatznummer. Manuell angelegte Einsätze haben keine Einsatznummer und werden nicht automatisch geteilt.
+
+Mit **„Einrichtung starten"** beginnt die geführte Einrichtung.
+
+### Einrichtung in vier Schritten
+
+#### 1. Ziel
+
+![Screenshot: Einrichtung – Schritt 1: Ziel](/images/connect/12_org_einsatzdaten_teilen_ziel.png)
+
+Hier wird das Bild gewählt, das am besten zur Organisation passt:
+
+| Ziel | Wer sieht wen | Voraussetzung |
+|---|---|---|
+| **Eine Zentrale sieht alles** | Ein Standort (z. B. Führungsdienst, FEZ oder ELW) sieht die Daten aller alarmierten Standorte. Die Standorte sehen die Zentrale, aber nicht einander. | Mindestens zwei Standorte |
+| **Alle eigenen Standorte sehen alles** | Jeder alarmierte Standort sieht die Daten aller anderen alarmierten Standorte der Organisation. | Mindestens zwei Standorte |
+| **Mit Nachbarorganisationen teilen** | Austausch mit anderen Feuerwehren, der DLRG oder dem Rettungsdienst, die dieselbe Leitstelle alarmiert. Lässt sich mit einem der beiden oberen Ziele kombinieren. | Leitstellenanbindung und mindestens eine weitere Organisation an dieser Leitstelle |
+| **Nur von Fall zu Fall** | Nichts wird automatisch geteilt. Im Einsatz fragt eine Einheit im EinsatzManager oder auf dem EinsatzTablet, und die andere Seite muss zustimmen. | – |
+
+#### 2. Beteiligte
+
+![Screenshot: Einrichtung – Schritt 2: Beteiligte mit „So wird verbunden"](/images/connect/12_org_einsatzdaten_teilen_beteiligte.png)
+
+Je nach Ziel wird hier festgelegt:
+
+- **Zentrale:** welcher Standort die Zentrale ist und welche Standorte mit ihr teilen. Standorte ohne Haken teilen nichts automatisch, auch nicht mit Nachbarorganisationen.
+- **Alle eigenen Standorte:** Es muss nichts ausgewählt werden.
+- **Nachbarorganisationen:** mit welchen Organisationen geteilt wird und welche eigenen Standorte mit ihnen teilen (alle Standorte, nur die Zentrale oder nur ein Standort). Zur Auswahl stehen die Organisationen derselben Leitstelle.
+
+Neue Standorte machen automatisch mit. Der Kasten **„So wird verbunden"** zeigt in Sätzen, wer wen sieht.
+
+#### 3. Daten und Dauer
+
+![Screenshot: Einrichtung – Schritt 3: Daten und Dauer](/images/connect/12_org_einsatzdaten_teilen_daten.png)
+
+Alle Standorte der Organisation teilen dieselben Datenarten:
+
+| Datenart | Inhalt |
+|---|---|
+| **Fahrzeuge und Status** | Welche Fahrzeuge im Einsatz sind, mit Status und Position |
+| **Besatzungsstärke** | Die Stärke der Besatzung, ohne Namen. Nur zusammen mit den Fahrzeugen |
+| **Lagemeldungen** | Meldungen aus EinsatzManager und EinsatzTablet |
+| **Kartenbereiche** | Auf der Einsatzkarte gezeichnete Bereiche, etwa Sperrzonen |
+| **Protokolleinträge** | Von Hand geschriebene Einträge im Einsatzprotokoll |
+| **Anhänge** | Fotos und Dokumente zum Einsatz |
+
+**Nie geteilt** werden die Namen der Besatzung und automatische Protokolleinträge wie „Besatzung zugewiesen".
+
+Die **Höchstdauer** (1, 2, 6, 12 oder 24 Stunden) begrenzt das Teilen: Neue Einträge werden ab der Alarmierung bis zum Einsatzende geteilt, höchstens aber für die gewählte Dauer. Das Teilen beginnt mit der Alarmierung, nicht erst mit Status 3. Was in dieser Zeit geteilt wurde, bleibt für die anderen sichtbar.
+
+Bei **„Nur von Fall zu Fall"** gilt die Auswahl für Einsätze, in denen eine Einheit eine andere fragt oder einer Anfrage zustimmt.
+
+#### 4. Prüfen
+
+![Screenshot: Einrichtung – Schritt 4: Prüfen](/images/connect/12_org_einsatzdaten_teilen_pruefen.png)
+
+Der letzte Schritt fasst Ziel, Standorte, Nachbarorganisationen, Daten und Dauer zusammen. Jeder Punkt lässt sich über **„Ändern"** korrigieren. Gespeichert wird mit **„Teilen aktivieren"** (bei „Nur von Fall zu Fall" mit **„Speichern"**).
+
+> **Achtung: Bisherige Regeln werden ersetzt.** Die Einrichtung gilt für die ganze Organisation. Eigene Regeln einzelner Standorte und eine bisherige eigene Regel der Organisation werden dabei überschrieben. Der Prüfschritt nennt die betroffenen Standorte.
+
+> Die Einrichtung gilt für Einsätze, die **nach dem Speichern alarmiert** werden. Laufende Einsätze ändern sich durch das Speichern nicht.
+
+### Übersicht
+
+![Screenshot: Übersicht „So teilt deine Organisation"](/images/connect/12_org_einsatzdaten_teilen_uebersicht.png)
+
+Nach der Einrichtung zeigt die Seite unter **„So teilt deine Organisation"**, welche Standorte miteinander verbunden werden, welche Daten geteilt werden und die Höchstdauer. Darunter stehen die Nachbarorganisationen und gegebenenfalls **„Standorte mit eigener Regel"**. Über **„Einrichtung ändern"** wird die Einrichtung erneut durchlaufen.
+
+### Beide Seiten müssen einander auswählen
+
+Mit einer anderen Organisation wird **nur verbunden, wenn beide Organisationen einander ausgewählt haben**. Wählt nur eine Seite die andere aus, wird nichts verbunden, unabhängig davon, wer zuerst alarmiert wird. Haben beide einander ausgewählt, verbindet Connect jeden gemeinsamen Einsatz automatisch, egal in welcher Reihenfolge alarmiert wird.
+
+- Die Administratoren der anderen Organisation richten dazu unter **Einsatzdaten teilen** ebenfalls das Teilen mit Nachbarorganisationen ein und wählen die eigene Organisation aus.
+- Ob die andere Seite das schon getan hat, kann das Portal noch nicht anzeigen. Partnerorganisationen sollten sich daher absprechen.
+- Fehlt eine Organisation in der Auswahl, wird sie von einer anderen Leitstelle alarmiert.
+- Ausgetauscht wird nur, was **beide Seiten** teilen: Teilt die eigene Organisation Lagemeldungen und die andere nicht, sind auch keine Lagemeldungen der anderen zu sehen.
+
+Ohne gegenseitige Auswahl können die Einheiten eine andere alarmierte Einheit im Einsatz trotzdem fragen, siehe [Einsätze → Einsatzdaten teilen](/connect/07_einsaetze#einsatzdaten-teilen).
+
+### Eigene Regel (für Fortgeschrittene)
+
+Passt keines der vier Ziele, lässt sich über **„Eigene Regel einrichten (für Fortgeschrittene)"** am Ende der Seite die Regel direkt bearbeiten. Die Regel der Organisation gilt für jeden Standort ohne eigene Regel. Eigene Regeln einzelner Standorte werden in den [Standort-Einstellungen](/connect/05_standorte#standort-einstellungen) unter **Einsätze** bearbeitet.
 
 | Feld | Beschreibung |
 |---|---|
-| **Aktiviert** | Schaltet die automatische Freigabe anhand dieser Vorlage ein |
-| **Ebene** | **Organisation** – Daten werden mit den ausgewählten Zielen dieser Organisation geteilt. **Leitstelle** – Daten werden zusätzlich mit allen Organisationen derselben Leitstelle geteilt (nur wählbar, wenn eine Leitstellenanbindung besteht) |
-| **Freigegebene Daten** | Welche Datentypen automatisch geteilt werden: Zugewiesene Fahrzeuge, Besatzung (nur zusammen mit Fahrzeugen), Lagemeldungen, Protokoll, Einsatzanhänge, Kartenformen |
-| **Freigabedauer** | Zeitspanne ab Einsatzbeginn, nach der die Freigabe automatisch endet (1 / 2 / 6 / 12 / 24 Stunden) |
-| **Zielorganisation** | **Genau eine** Partnerorganisation (Einfachauswahl). Gemeint sind damit **alle Standorte** dieser Organisation, auch solche, die später hinzukommen |
-| **Zielstandorte** | Ergänzend: beliebig viele einzelne Standorte (Mehrfachauswahl), auch aus anderen Organisationen derselben Leitstelle oder aus der eigenen Organisation |
+| **Aktivieren** | Schaltet das automatische Teilen nach dieser Regel ein |
+| **Ebene** | **Organisation** – nur Standorte der eigenen Organisation kommen als Ziel infrage. **Leitstelle** – zusätzlich Organisationen derselben Leitstelle (nur wählbar, wenn eine Leitstellenanbindung besteht) |
+| **Freigegebene Daten** | Zugewiesene Fahrzeuge, Besatzung (nur zusammen mit Fahrzeugen), Lagemeldungen, Protokoll, Einsatzanhänge, Kartenformen |
+| **Freigabedauer** | Höchstdauer ab Alarmierung (1 / 2 / 6 / 12 / 24 Stunden) |
+| **Zielorganisation** | **Genau eine** Organisation oder **„Keine"**. Gemeint sind **alle Standorte** dieser Organisation, auch solche, die später hinzukommen |
+| **Zielstandorte** | Ergänzend: beliebig viele einzelne Standorte, auch aus anderen Organisationen derselben Leitstelle oder aus der eigenen Organisation |
 
-> Eine automatische Verbindung zwischen zwei Einsätzen kommt nur zustande, wenn **beide Seiten** eine aktive Vorlage hinterlegt haben, die jeweils auf die andere Organisation bzw. den anderen Standort zeigt. Ein Standort-Template hat Vorrang vor dem Organisations-Template. Fehlt bei einer Seite die passende Vorlage, kann die Freigabe für den betroffenen Einsatz weiterhin manuell in der Einsatz-Detailansicht eingerichtet werden.
-
-#### Zielorganisation und Zielstandorte kombinieren
-
-Die beiden Felder **ergänzen sich**: Ein Einsatz wird automatisch verbunden, wenn er **zur Zielorganisation gehört ODER an einem der Zielstandorte** angelegt wurde.
+Ein Einsatz wird verbunden, wenn er **zur Zielorganisation gehört ODER an einem der Zielstandorte** angelegt wurde und die Regel der Gegenseite ebenfalls auf den eigenen Standort zeigt.
 
 - **Mehrere Organisationen:** Als Zielorganisation kann nur eine Organisation gewählt werden. Weitere Organisationen werden erreicht, indem ihre Standorte unter **Zielstandorte** ausgewählt werden.
-- **Eigene Standorte:** Ist bei der Ebene **Leitstelle** eine fremde Organisation als Zielorganisation gewählt, sind die eigenen Standorte **nicht** automatisch enthalten. Sollen auch die eigenen Standorte untereinander Daten austauschen, müssen sie zusätzlich unter Zielstandorte ausgewählt werden.
-- **Auswahlliste:** Bei der Ebene **Leitstelle** erscheinen nur Organisationen, die an derselben Leitstelle angebunden sind und für die „Einsatzdaten teilen" freigeschaltet ist.
-- **Standort-Vorlage ersetzt Organisations-Vorlage:** Hat ein Standort eine eigene Vorlage, gilt für diesen Standort **ausschließlich** dessen Vorlage. Die Ziele der Organisations-Vorlage werden nicht zusätzlich übernommen.
-- **Gleiche Datentypen:** Ein Datentyp wird nur ausgetauscht, wenn ihn beide Seiten unter „Freigegebene Daten" ausgewählt haben. Partnerorganisationen sollten ihre Vorlagen daher abstimmen.
-
-**Beispiel:** Eine Feuerwehr möchte Einsatzdaten mit allen Standorten der Gemeinde A und mit der Gemeinde B teilen, die an dieselbe Leitstelle angebunden ist.
-
-| Feld | Einstellung |
-|---|---|
-| **Ebene** | Leitstelle |
-| **Zielorganisation** | Gemeinde A – damit sind alle Standorte von Gemeinde A abgedeckt |
-| **Zielstandorte** | Alle Standorte von Gemeinde B, sowie bei Bedarf die eigenen Standorte |
-
-Gemeinde A und Gemeinde B hinterlegen ihrerseits eine aktive Vorlage, in der die Feuerwehr als Ziel eingetragen ist, und wählen dieselben Datentypen aus.
+- **Eigene Standorte:** Ist eine fremde Organisation als Zielorganisation gewählt, sind die eigenen Standorte **nicht** automatisch enthalten. Sollen auch die eigenen Standorte untereinander Daten austauschen, müssen sie zusätzlich unter Zielstandorte ausgewählt werden. Zielt die Regel auf die eigene Organisation, ist sie automatisch gegenseitig.
+- **Standortregel ersetzt Organisationsregel:** Hat ein Standort eine eigene Regel, gilt für diesen Standort **ausschließlich** diese Regel.
 
 ---
 
@@ -292,10 +367,3 @@ Für jeden Datentyp kann ein Löschintervall gewählt werden:
 
 > **Wichtig:** Die Daten werden automatisch und unwiederbringlich gelöscht. Die Einstellungen sorgfältig prüfen, bevor sie aktiviert werden.
 
----
-
-## Organisation löschen
-
-**Organisationseinstellungen → Organisation löschen**
-
-Löscht die gesamte Organisation und alle zugehörigen Daten dauerhaft. Dieser Vorgang ist **nicht umkehrbar** und erfordert eine ausdrückliche Bestätigung.
