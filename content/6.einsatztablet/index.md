@@ -33,3 +33,4 @@ Das EinsatzTablet wurde **komplett neu entwickelt** und ersetzt die bisherige Ap
 | [Setup](/einsatztablet/15_setup) | Alle Einstellungen des Tablets |
 | [Offline & Fehlerbehebung](/einsatztablet/16_offline_und_fehlerbehebung) | Verhalten ohne Netz, Diagnose und Fehler melden |
 | [Umstieg vom alten EinsatzTablet](/einsatztablet/17_umstieg) | Was neu ist, was sich geändert hat und was noch folgt |
+| [Schulungsunterlagen](/einsatztablet/18_schulungsunterlagen) | Präsentation für die Mannschaftsschulung zum Herunterladen |
