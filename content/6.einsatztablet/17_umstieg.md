@@ -35,6 +35,7 @@ Die Dokumentation der bisherigen App bleibt vorerst unter [EinsatzTablet (alt)](
 - **Arbeiten ohne Netz** – Meldungen, Status, Besatzung und Fotos werden zwischengespeichert und nachgesendet
 - **Schnellaktionen** für Foto, Mängelmeldung, Besatzung, Meldung und Hydrantensuche
 - **Online-Speicher über Connect** – Nextcloud oder Connect Storage werden zentral im Connect Portal verbunden, keine Zugangsdaten mehr auf dem Tablet
+- **TETRAcontrol UBX-Box** (ab v0.2.1) – Funkgerät per Bluetooth: wer spricht, Lautstärke, Betriebsart, Gruppenwechsel mit eigenen Funkgruppen, SDS, Status über das Funkgerät und Einsatzort ans Navi (Einrichtung unter Setup → UBX-Box; Überblick in den [Schulungsunterlagen](/einsatztablet/18_schulungsunterlagen))
 
 ---
 
@@ -54,8 +55,6 @@ Die Dokumentation der bisherigen App bleibt vorerst unter [EinsatzTablet (alt)](
 
 | Funktion | Stand |
 |---|---|
-| **TETRAcontrol UBX-Box** (Status und SDS über das Funkgerät) | Noch nicht enthalten, geplant für das **2. Quartal 2027**. Wer die UBX-Box nutzt, bleibt dafür bis dahin beim bisherigen EinsatzTablet |
-| **Funkgruppen** | Noch nicht verfügbar |
 | **Einstellungen für Benachrichtigungen** | Folgen in Kürze |
 
 ::note
