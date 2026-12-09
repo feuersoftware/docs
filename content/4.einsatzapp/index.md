@@ -31,3 +31,4 @@ Verfügbar für **iOS** (iPhone/iPad) und **Android**.
 | [Longpress-Aktionen](/einsatzapp/13_longpress_aktionen) | Alle versteckten Funktionen durch langes Drücken |
 | [Weitere Funktionen](/einsatzapp/14_weiteres) | Statistiken, Mangelberichte, Blog, u. v. m. |
 | [Häufige Fragen (FAQ)](/einsatzapp/15_faq) | Schnelle Antworten auf die häufigsten Fragen |
+| [Schulungsunterlagen](/einsatzapp/16_schulungsunterlagen) | Präsentation für die Mannschaftsschulung zum Herunterladen |
