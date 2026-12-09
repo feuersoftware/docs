@@ -35,7 +35,7 @@ e:LION bringt einen eigenen, voll funktionsfähigen **SSL-Webserver** mit, über
 
 Die Konfiguration erfolgt anhand der offiziellen Einrichtungsanleitung als PDF:
 
-[e:LION Anleitung SSL-Server (PDF)](/downloads/elion_anleitung_ssl_server.pdf) – enthält die vollständigen Schritte zur Einrichtung des e:LION-Webservers und zur Verbindungskonfiguration mit FeuerSoftware Connect.
+[e:LION Anleitung SSL-Server (PDF)](/downloads/elion_anleitung_ssl_server.pdf){target="_blank"} – enthält die vollständigen Schritte zur Einrichtung des e:LION-Webservers und zur Verbindungskonfiguration mit FeuerSoftware Connect.
 
 1. SSL-Webserver von e:LION gemäß Anleitung einrichten
 2. Im Connect Portal zur **Standort-Ebene** wechseln

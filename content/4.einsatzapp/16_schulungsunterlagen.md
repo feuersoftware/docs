@@ -17,8 +17,8 @@ Stand: **EinsatzApp 2026.9.2**, Dezember 2026. Alle Screenshots stammen aus unse
 
 | Datei | Format | Größe |
 |---|---|---|
-| [EinsatzApp – Mannschaftsschulung (PowerPoint)](/downloads/schulung/EinsatzApp_Mannschaftsschulung.pptx) | PPTX, anpassbar, mit Sprechernotizen | 3,5 MB |
-| [EinsatzApp – Mannschaftsschulung (PDF)](/downloads/schulung/EinsatzApp_Mannschaftsschulung.pdf) | PDF zum Ansehen und Drucken | 6,5 MB |
+| [EinsatzApp – Mannschaftsschulung (PowerPoint)](/downloads/schulung/EinsatzApp_Mannschaftsschulung.pptx){target="_blank"} | PPTX, anpassbar, mit Sprechernotizen | 3,5 MB |
+| [EinsatzApp – Mannschaftsschulung (PDF)](/downloads/schulung/EinsatzApp_Mannschaftsschulung.pdf){target="_blank"} | PDF zum Ansehen und Drucken | 6,5 MB |
 
 ---
 

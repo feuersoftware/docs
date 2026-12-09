@@ -17,8 +17,8 @@ Stand: **EinsatzTablet v0.2.1**, Dezember 2026. Alle Screenshots stammen aus uns
 
 | Datei | Format | Größe |
 |---|---|---|
-| [EinsatzTablet – Mannschaftsschulung (PowerPoint)](/downloads/schulung/EinsatzTablet_Mannschaftsschulung.pptx) | PPTX, anpassbar, mit Sprechernotizen | 4,7 MB |
-| [EinsatzTablet – Mannschaftsschulung (PDF)](/downloads/schulung/EinsatzTablet_Mannschaftsschulung.pdf) | PDF zum Ansehen und Drucken | 9,5 MB |
+| [EinsatzTablet – Mannschaftsschulung (PowerPoint)](/downloads/schulung/EinsatzTablet_Mannschaftsschulung.pptx){target="_blank"} | PPTX, anpassbar, mit Sprechernotizen | 4,7 MB |
+| [EinsatzTablet – Mannschaftsschulung (PDF)](/downloads/schulung/EinsatzTablet_Mannschaftsschulung.pdf){target="_blank"} | PDF zum Ansehen und Drucken | 9,5 MB |
 
 ---
 
