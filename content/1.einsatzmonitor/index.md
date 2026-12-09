@@ -6,6 +6,10 @@ description: Dokumentation für den EinsatzMonitor - Das zentrale Anzeigesystem 
 
 Willkommen zur Dokumentation des EinsatzMonitors. Der EinsatzMonitor ist das zentrale Anzeigesystem für Einsatzinformationen in Feuerwehrwachen.
 
+::callout{type="info"}
+Neu: Der **EinsatzMonitor Web** läuft direkt im Browser, ohne Installation. Er befindet sich aktuell in der Beta-Phase. Mehr dazu unter [EinsatzMonitor Web (Beta)](/einsatzmonitor-web).
+::
+
 ## Übersicht
 
 Der EinsatzMonitor bietet folgende Hauptfunktionen:

@@ -55,6 +55,18 @@ Unsere Produkte
 
   :::u-page-feature
   ---
+  icon: i-lucide-monitor-play
+  to: /einsatzmonitor-web
+  ---
+  #title
+  [EinsatzMonitor Web (Beta)]{.text-primary}
+
+  #description
+  Der neue EinsatzMonitor im Browser – ohne Installation, eingerichtet über das Connect Portal.
+  :::
+
+  :::u-page-feature
+  ---
   icon: i-lucide-link
   to: /connect
   ---
