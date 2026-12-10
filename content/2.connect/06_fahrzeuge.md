@@ -36,6 +36,33 @@ Die Ansicht kann nach Verfügbarkeitsstatus gefiltert und per Suche eingeschrän
 
 ---
 
+## Funkgerätekennungen (ISSI)
+
+Über die **Funkgerätekennung** (bei TETRA die ISSI) ordnet Connect eingehende Daten einem Fahrzeug zu, z. B. Fahrzeugstatus und GPS-Positionen über [TetraControl](/connect/schnittstellen/tetracontrol) oder die [Public API](/connect/schnittstellen/public_api) sowie Fahrzeuge, die von der Leitstelle alarmiert werden.
+
+Ist in einem Fahrzeug mehr als ein Funkgerät verbaut (z. B. ein MRT und ein zusätzliches HRT), können Sie neben der Funkgerätekennung beliebig viele **zusätzliche Funkgerätekennungen** hinterlegen. Connect ordnet dann Status, Positionen und Alarmierungen jeder dieser Kennungen demselben Fahrzeug zu.
+
+### Zusätzliche Funkgerätekennungen eintragen
+
+1. **Seitenleiste → Fahrzeuge** → Fahrzeug öffnen → **Bearbeiten** (oder beim Anlegen eines neuen Fahrzeugs)
+2. Im Feld **Funkgerätekennung (Bei TETRA ISSI)** die Kennung des Hauptfunkgeräts eintragen.
+3. Unter **Zusätzliche Funkgerätekennungen** die weiteren Kennungen eintragen. Über **„Neu"** fügen Sie weitere Zeilen hinzu, über das **X** entfernen Sie eine Kennung.
+4. Speichern
+
+In der Fahrzeugübersicht und in der Detailansicht werden die zusätzlichen Kennungen in Klammern hinter der Funkgerätekennung angezeigt, z. B. `1234567 (2345678,3456789)`.
+
+::note
+- Zusätzliche Funkgerätekennungen können nur eingetragen werden, wenn auch eine **Funkgerätekennung** angegeben ist.
+- Alle Kennungen eines Fahrzeugs müssen unterschiedlich sein.
+- Jede Kennung sollte innerhalb der Organisation nur **einem** Fahrzeug zugeordnet sein. Ist dieselbe Kennung bei mehreren Fahrzeugen hinterlegt, ist die Zuordnung von Status und Positionen nicht eindeutig.
+::
+
+::tip
+Über die [Public API](/connect/schnittstellen/public_api) können Status und Position mit jeder Kennung eines Fahrzeugs gesetzt werden (`/vehicle/{radioId}/status`). Beim Abrufen der Fahrzeuge werden die zusätzlichen Kennungen im Feld `SecondaryRadioIds` mitgeliefert.
+::
+
+---
+
 ## Fahrzeug-Detailansicht
 
 Ein Fahrzeug öffnen → mehrere Tabs:

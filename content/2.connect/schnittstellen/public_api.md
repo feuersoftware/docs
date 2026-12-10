@@ -410,6 +410,8 @@ Alle Felder sind optional. Über die öffentliche API vorgenommene Änderungen e
 | `GET` | `/vehicle/{radioId}/status` | Aktuellen Status eines Fahrzeugs abrufen. |
 | `POST` | `/vehicle/{radioId}/status` | Status und/oder Position eines Fahrzeugs setzen. |
 | `GET` | `/vehicle/{radioId}/image` | Fahrzeugbild als JPEG. |
+
+Als `{radioId}` kann die Funkgerätekennung oder eine der [zusätzlichen Funkgerätekennungen](/connect/06_fahrzeuge#funkgerätekennungen-issi) eines Fahrzeugs verwendet werden.
 | `GET` | `/vehicle/{vehicleId}/properties` | Benutzerdefinierte Fahrzeugeigenschaften. |
 | `POST` | `/vehicle/{vehicleId}/properties` | Fahrzeugeigenschaften erstellen oder aktualisieren. |
 | `GET/POST/PUT/DELETE` | `/vehicle/{vehicleId}/cvm/{id}` | CVM-Module (Fahrzeugcomputer) verwalten. |
