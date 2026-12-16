@@ -3,11 +3,11 @@ title: Umstieg vom bisherigen Monitor
 description: Vom bisherigen EinsatzMonitor (Windows-Anwendung) auf den EinsatzMonitor Web umsteigen
 ---
 
-Der EinsatzMonitor Web ersetzt mittelfristig den bisherigen EinsatzMonitor (Windows-Anwendung). Während der Beta-Phase könnt ihr beide parallel nutzen.
-
-::callout{type="warning"}
-Der EinsatzMonitor Web befindet sich in der **Beta-Phase**. Testet ihn zunächst parallel zum bisherigen Monitor, bevor ihr umstellt.
+::caution
+**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
 ::
+
+Der EinsatzMonitor Web ersetzt mittelfristig den bisherigen EinsatzMonitor (Windows-Anwendung). Während der Beta-Phase könnt ihr beide parallel nutzen. Testet den EinsatzMonitor Web zunächst parallel, bevor ihr umstellt.
 
 ---
 

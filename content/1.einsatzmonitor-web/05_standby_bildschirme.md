@@ -3,6 +3,10 @@ title: Standby-Bildschirme
 description: Alle Standby-Bildschirme des EinsatzMonitor Web und ihre Einstellungen im Connect Portal
 ---
 
+::caution
+**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
+::
+
 Im Ruhezustand zeigt der Monitor nacheinander die Standby-Bildschirme. Welche Bildschirme in welcher Reihenfolge erscheinen, legt ihr im Portal fest.
 
 ---

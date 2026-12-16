@@ -3,6 +3,10 @@ title: Anmeldung
 description: EinsatzMonitor Web per QR-Code oder Passwort anmelden, Verbindung lösen und abmelden
 ---
 
+::caution
+**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
+::
+
 Öffnet auf dem Bildschirm [monitor.feuersoftware.com](https://monitor.feuersoftware.com). Ihr habt zwei Möglichkeiten zur Anmeldung:
 
 - **Mit QR-Code anmelden** (empfohlen): Ihr verbindet den Bildschirm mit der EinsatzApp. Am Bildschirm muss kein Passwort eingegeben werden.

@@ -3,6 +3,10 @@ title: Einsatz-Layouts
 description: Eigene Layouts für die Einsatzansicht des EinsatzMonitor Web im Raster-Editor gestalten
 ---
 
+::caution
+**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
+::
+
 Reichen euch die fertigen Layouts **Standard**, **Kompakt** und **Erweitert** nicht, gestaltet ihr im Reiter **Einsatz-Layouts** eine eigene Einsatzansicht. Ihr setzt die einzelnen Elemente frei auf ein Raster und bestimmt ihre Größe.
 
 ![Screenshot: Einsatz-Layout-Editor](/images/einsatzmonitor-web/portal-layouts.jpg)
