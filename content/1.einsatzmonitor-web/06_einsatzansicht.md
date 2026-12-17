@@ -3,10 +3,6 @@ title: Einsatzansicht
 description: Einsatzansicht des EinsatzMonitor Web – Layouts, Einsatzdaten, Rückmeldungen, Karte, Hilfsfrist, Töne und Sprachausgabe
 ---
 
-::caution
-**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
-::
-
 Sobald ein Einsatz in Connect eingeht, wechselt der Monitor in die Einsatzansicht. Was dort zu sehen ist, stellt ihr im Portal unter **Geräte** → **Monitor** → **Einstellungen** ein.
 
 ![Screenshot: Einsatzansicht im Layout „Standard“](/images/einsatzmonitor-web/einsatz-standard.jpg)

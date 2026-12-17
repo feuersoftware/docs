@@ -3,10 +3,6 @@ title: Einrichtung
 description: EinsatzMonitor Web einrichten – Monitor im Connect Portal anlegen, Bildschirm vorbereiten und anmelden
 ---
 
-::caution
-**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
-::
-
 Die Einrichtung besteht aus drei Schritten:
 
 1. Monitor im Connect Portal anlegen

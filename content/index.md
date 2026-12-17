@@ -62,7 +62,7 @@ Unsere Produkte
   [EinsatzMonitor Web (Beta)]{.text-primary}
 
   #description
-  Der neue EinsatzMonitor im Browser – ohne Installation, eingerichtet über das Connect Portal. Noch nicht freigeschaltet, der Beta-Test startet in Kürze.
+  Der neue EinsatzMonitor im Browser – ohne Installation, eingerichtet über das Connect Portal.
   :::
 
   :::u-page-feature

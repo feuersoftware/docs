@@ -3,10 +3,6 @@ title: Monitore verwalten
 description: Monitorliste im Connect Portal, Status, allgemeine Einstellungen, Klonen, Passwort erneuern und Verbindung lösen
 ---
 
-::caution
-**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
-::
-
 Alle Monitore eines Standorts findet ihr im [Connect Portal](https://connect.feuersoftware.com/v2/) unter **Geräte** → Reiter **Monitor**. Monitore der Organisation verwaltet ihr auf Organisationsebene unter **Geräte**.
 
 ![Screenshot: Monitorliste](/images/einsatzmonitor-web/portal-monitorliste.jpg)

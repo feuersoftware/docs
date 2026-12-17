@@ -3,10 +3,6 @@ title: Häufige Fragen
 description: Häufige Fragen und Lösungen zum EinsatzMonitor Web
 ---
 
-::caution
-**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
-::
-
 ## Der Monitor spielt keinen Ton ab
 
 Browser blockieren Töne, bis jemand auf der Seite klickt. Gebt die automatische Tonwiedergabe für `monitor.feuersoftware.com` frei (siehe [Tonwiedergabe erlauben](/einsatzmonitor-web/02_einrichtung#tonwiedergabe-erlauben)) oder klickt einmal auf den Monitor. Prüft außerdem im Portal unter **Soundeinstellungen**, ob **Alarmsound abspielen** aktiviert ist und die Lautstärke passt.

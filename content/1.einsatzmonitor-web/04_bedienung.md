@@ -3,10 +3,6 @@ title: Bedienung
 description: Aufbau des EinsatzMonitor Web, Statusleiste, Standby-Karussell und Wechsel in die Einsatzansicht
 ---
 
-::caution
-**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
-::
-
 Der EinsatzMonitor Web läuft im Normalfall ohne Bedienung. Er wechselt selbstständig zwischen Standby-Bildschirmen und Einsatzansicht. Mit Maus, Tastatur oder Touch könnt ihr trotzdem eingreifen.
 
 ---

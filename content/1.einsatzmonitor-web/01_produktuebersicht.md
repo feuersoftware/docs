@@ -3,11 +3,11 @@ title: Produktübersicht
 description: Funktionen, Systemvoraussetzungen und Unterschiede des EinsatzMonitor Web
 ---
 
-::caution
-**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
-::
-
 Der EinsatzMonitor Web ist eine Vollbild-Anzeige für Feuerwehrhäuser und Wachen. Im Ruhezustand zeigt er nacheinander verschiedene Informationsbildschirme, zum Beispiel Termine, Wetterwarnungen oder Fahrzeugstatus. Sobald ein Einsatz eingeht, wechselt er automatisch in die Einsatzansicht.
+
+::callout{type="warning"}
+Der EinsatzMonitor Web befindet sich in der **Beta-Phase**.
+::
 
 ---
 

@@ -3,13 +3,12 @@ title: EinsatzMonitor Web (Beta)
 description: Der neue EinsatzMonitor läuft im Browser – ohne Installation, eingerichtet über das Connect Portal
 ---
 
-::caution
-**Der EinsatzMonitor Web ist noch nicht freigeschaltet und kann aktuell noch nicht genutzt werden. Der Beta-Test startet in Kürze.**
+Der **EinsatzMonitor Web** ist der neue EinsatzMonitor von FeuerSoftware. Er läuft direkt im Browser unter [monitor.feuersoftware.com](https://monitor.feuersoftware.com). Ihr müsst nichts installieren. Alle Einstellungen nehmt ihr zentral im [Connect Portal](https://connect.feuersoftware.com/v2/) vor.
 
-Bis zum Start können sich Funktionen und Oberflächen noch ändern. Diese Dokumentation dient vorab zur Information.
+::callout{type="warning"}
+Der EinsatzMonitor Web befindet sich in der **Beta-Phase**. Funktionen und Oberflächen können sich noch ändern. Feedback nehmen wir gerne über die [Community](https://feuersoftware.com/forum/) oder den Support entgegen.
 ::
 
-Der **EinsatzMonitor Web** ist der neue EinsatzMonitor von FeuerSoftware. Er läuft direkt im Browser unter [monitor.feuersoftware.com](https://monitor.feuersoftware.com). Ihr müsst nichts installieren. Alle Einstellungen nehmt ihr zentral im [Connect Portal](https://connect.feuersoftware.com/v2/) vor.
 
 ![Screenshot: Anmeldeseite des EinsatzMonitor Web](/images/einsatzmonitor-web/login-start.jpg)
 
