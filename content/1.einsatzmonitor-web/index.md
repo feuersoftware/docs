@@ -6,7 +6,7 @@ description: Der neue EinsatzMonitor läuft im Browser – ohne Installation, ei
 Der **EinsatzMonitor Web** ist der neue EinsatzMonitor von FeuerSoftware. Er läuft direkt im Browser unter [monitor.feuersoftware.com](https://monitor.feuersoftware.com). Ihr müsst nichts installieren. Alle Einstellungen nehmt ihr zentral im [Connect Portal](https://connect.feuersoftware.com/v2/) vor.
 
 ::callout{type="warning"}
-Der EinsatzMonitor Web befindet sich in der **Beta-Phase**. Funktionen und Oberflächen können sich noch ändern. Feedback nehmen wir gerne über die [Community](https://feuersoftware.com/forum/) oder den Support entgegen.
+Der EinsatzMonitor Web befindet sich in der **Beta-Phase**. Funktionen und Oberflächen können sich noch ändern. Feedback nehmen wir gerne per E-Mail an [info@feuersoftware.com](mailto:info@feuersoftware.com) entgegen.
 ::
 
 
