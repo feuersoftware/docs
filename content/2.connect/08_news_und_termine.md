@@ -29,9 +29,22 @@ Die News-Übersicht zeigt alle Beiträge in chronologischer Reihenfolge mit Tite
    - **Adressatengruppen** – welche Gruppen oder Alarmgruppen den Beitrag sehen können
    - **Mailinglisten** (optional) – Organisations- oder Standort-Mailinglisten direkt als zusätzlichen Verteiler auswählen
    - **Anhänge** (optional) – Dateien anhängen, siehe [Anhänge](#anhänge)
+   - **Keine Benachrichtigung versenden** (optional) – siehe [Benachrichtigung](#benachrichtigung)
 3. **„Veröffentlichen"** klicken
 
 Der Beitrag erscheint sofort in der EinsatzApp und im Connect-Dashboard. Benutzer mit aktivierten News-Benachrichtigungen erhalten eine Push-Benachrichtigung auf Ihr Mobiltelefon. News werden auch auf dem EinsatzMonitor in der Standby-Anzeige angezeigt.
+
+### Benachrichtigung
+
+Beim Speichern einer News erhalten alle Adressaten mit aktivierten News-Benachrichtigungen eine Push-Benachrichtigung. Beginnt die News erst an einem späteren Tag, wird die Benachrichtigung zu diesem Zeitpunkt verschickt.
+
+Mit **„Keine Benachrichtigung versenden"** wird die News still veröffentlicht oder gespeichert, z. B. wenn nur ein Tippfehler korrigiert wird. Die News ist trotzdem sofort in der EinsatzApp, im Dashboard und auf dem EinsatzMonitor sichtbar.
+
+- Die Option erscheint nur, wenn die News **heute oder früher** beginnt. Wird der Beginn in die Zukunft verschoben, ist sie wieder abgewählt.
+- Sie gilt nur für **dieses eine Speichern** und ist beim nächsten Bearbeiten wieder abgewählt.
+- Ist sie gewählt, entfällt die Option **„Benachrichtigungen sofort verschicken"**.
+
+Die Option gibt es beim Erstellen und Bearbeiten im Portal und in der [EinsatzApp](/einsatzapp/08_nachrichten_infotafel#news-erstellen).
 
 ### Typen
 
@@ -199,11 +212,36 @@ Die Sichtbarkeit eines Orga-Kalenders kann auf bestimmte Gruppen eingeschränkt 
 
 ---
 
-## Termine per CSV importieren
+## Termine importieren
 
-Mehrere Termine können auf einmal per CSV-Datei importiert werden.
+Mehrere Termine lassen sich auf einmal in einen bestehenden Connect-Kalender importieren.
 
-**Seitenleiste → Termine → „Kalender verwalten" → CSV-Import**
+**Seitenleiste → Termine → „Kalender verwalten" → Upload-Symbol beim Kalender**
+
+Der Import fragt zuerst, woher die Termine kommen:
+
+| Quelle | Beschreibung |
+|---|---|
+| **ICS-Datei** | Kalenderdatei (`.ics`), z. B. exportiert aus Outlook, Google Kalender oder Apple Kalender |
+| **ICS-Link** | Termine einmalig über einen Kalender-Link laden (`http://`, `https://` oder `webcal://`). Der Link wird nicht gespeichert |
+| **CSV-Datei** | Tabellendatei im Connect-Importformat (siehe [unten](#termine-per-csv-importieren)) |
+
+Nach dem Import zeigt das Portal, wie viele Termine importiert und wie viele übersprungen wurden.
+
+::callout{type="info"}
+Das Upload-Symbol gibt es nur bei lokalen Kalendern. Remote-Kalender (mit URL) lassen sich nicht befüllen, und es wird die Berechtigung zum Verwalten des Kalenders benötigt.
+::
+
+### ICS-Datei oder ICS-Link
+
+- Die Termine werden **einmalig** übernommen und sind danach ganz normale Connect-Termine, die sich bearbeiten lassen. Ein ICS-Link wird nicht gespeichert, der Kalender aktualisiert sich also nicht automatisch. Soll ein externer Kalender dauerhaft synchron bleiben, legt stattdessen einen [Remote-Kalender](#remote-kalender-ical) an.
+- **Keine Duplikate:** Termine, die schon im Kalender vorhanden sind (gleiche ICS-ID), werden übersprungen. Dieselbe Datei lässt sich also gefahrlos erneut importieren. Vorhandene Termine werden nie überschrieben.
+- **Serien:** Einfache Terminserien (täglich, wöchentlich, monatlich an einem festen Tag, jährlich) bleiben eine Serie. Komplexere Regeln wie „jeden 1. Montag im Monat" und Serien mit Ausnahmen werden als Einzeltermine importiert.
+- **Zeitraum:** Importiert werden Termine von einem Jahr in der Vergangenheit bis ein Jahr in der Zukunft, bei Serien ab einem Monat in der Vergangenheit. Abgesagte Termine werden übersprungen.
+- **Inhalt:** Titel, Beschreibung, Ort und Zeiten werden übernommen, Anhänge, Teilnehmer und Anmeldungen nicht.
+- **Grenzen:** höchstens 10 MB bzw. 1000 Termine pro Import.
+
+### Termine per CSV importieren
 
 ![Screenshot: CSV-Import](/images/connect/08_csv_import.png)
 

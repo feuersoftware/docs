@@ -60,7 +60,7 @@ Bei einem neuen Einsatz spielt der Monitor einen **Alarmton** ab und liest den E
 
 ## So legt ihr los
 
-1. **Monitor im Connect Portal anlegen:** unter **Geräte** → **Monitor** → **Neuen Monitor erstellen**. Wer seinen bisherigen Monitor schon im Portal hat, kann ihn auch **klonen**.
+1. **Monitor im Connect Portal anlegen:** unter **Geräte** → **Monitor** → **Neuen Monitor erstellen**. Für den Parallelbetrieb legt ihr dafür einen eigenen Monitor an.
 2. **Einstellungen vornehmen:** Standby-Bildschirme, Einsatzansicht, Karte und Töne einrichten.
 3. **Bildschirm vorbereiten:** [monitor.feuersoftware.com](https://monitor.feuersoftware.com) im Browser öffnen, Tonwiedergabe erlauben und Vollbild einschalten.
 4. **Anmelden:** per QR-Code mit der EinsatzApp oder mit Benutzername und Passwort des Monitors.

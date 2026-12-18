@@ -31,6 +31,8 @@ Berechtigte Benutzer können News erstellen:
 3. Titel, Inhalt und optionales Bild eingeben
 4. **„Veröffentlichen"** tippen
 
+Beim Veröffentlichen und beim Bearbeiten einer News erhalten die Adressaten eine Push-Benachrichtigung. Soll das nicht passieren, z. B. bei einer kleinen Korrektur, vorher **„Keine Benachrichtigung versenden"** aktivieren. Die Option erscheint nur, wenn die News heute oder früher beginnt, und gilt nur für dieses eine Speichern. Details: [Connect: News – Benachrichtigung](/connect/08_news_und_termine#benachrichtigung).
+
 ---
 
 ## Infoboard

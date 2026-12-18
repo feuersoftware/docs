@@ -34,7 +34,7 @@ Die Kopfzeile zeigt:
 - **Laufzeit** (bei aktiven Einsätzen in Echtzeit)
 - **Live-Status-Badge** (Verbindungsstatus)
 - Schaltfläche **„Bearbeiten"** zum Öffnen der Bearbeitungsseite
-- **„Ihr seht auch: …"** mit den Standorten, deren Einsatzdaten geteilt werden, und der Zahl offener Fragen, wenn der Einsatz über [Einsatzdaten teilen](#einsatzdaten-teilen) verbunden ist. Ein Klick springt zum Abschnitt „Bei diesem Einsatz". Auf kleineren Bildschirmen erscheinen nur Symbol und Zahl.
+- **„Ihr seht auch: …"** bzw. **„Bei diesem Einsatz"**, wenn weitere Einheiten mit derselben Einsatznummer alarmiert wurden, dazu die Zahl offener Fragen. Ein Klick öffnet die Übersicht zu [Einsatzdaten teilen](#einsatzdaten-teilen). Auf kleineren Bildschirmen erscheinen nur Symbol und Zahl.
 
 ---
 
@@ -306,28 +306,36 @@ Im Einsatz wird nichts eingestellt: Welche Daten wie lange geteilt werden, kommt
 
 ### Kopfzeile
 
-**„Ihr seht auch: …"** nennt die Standorte, mit denen ihr gerade austauscht, und die Zahl offener Fragen. Ein Klick springt zum Abschnitt „Bei diesem Einsatz".
+In der Kopfzeile steht **„Ihr seht auch: …"** mit den Standorten, mit denen ihr gerade austauscht. Solange ihr mit niemandem austauscht, steht dort **„Bei diesem Einsatz"**. Daneben erscheint die Zahl offener Fragen. Ein Klick öffnet die Übersicht **„Bei diesem Einsatz"**.
 
-### Abschnitt „Bei diesem Einsatz"
+### Offene Fragen
 
-In der rechten Spalte steht unter **„Bei diesem Einsatz"** jede Einheit, die ebenfalls mit dieser Einsatznummer alarmiert wurde, mit einem Satz zum Stand und höchstens einer Aktion:
+Fragt eine andere Einheit, ob ihr Einsatzdaten austauschen wollt, erscheint die Frage als kleine Karte in der rechten Spalte: **„… fragt, ob ihr gegenseitig … sehen wollt."** mit den Schaltflächen **„Ja, austauschen"** und **„Nein"**. Die Antwort gilt nur für diesen Einsatz. Gibt es keine offenen Fragen, zeigt die rechte Spalte dazu nichts an.
+
+Ein **„Nein"** wird gespeichert: Die Frage verschwindet auf allen Geräten, und die andere Einheit kann bei diesem Einsatz nicht erneut fragen. Mit „Doch austauschen" lässt sich das Nein später zurücknehmen.
+
+### Übersicht „Bei diesem Einsatz"
+
+Die Übersicht hinter der Kopfzeile listet die Einheiten, die ebenfalls mit dieser Einsatznummer alarmiert wurden, jeweils mit einem Satz zum Stand und höchstens einer Aktion:
 
 | Stand | Anzeige | Aktion |
 |---|---|---|
 | Ihr tauscht aus | „Ihr seht gegenseitig …" (bei automatischem Teilen mit dem Zusatz „Automatisch, wie im Portal eingerichtet") | **„Nicht mehr austauschen"** (unter „Mehr") |
-| Die andere Einheit fragt | „… fragt, ob ihr gegenseitig … sehen wollt." | **„Ja, austauschen"** oder **„Nein"** (gilt nur für diesen Einsatz) |
+| Die andere Einheit fragt | „… fragt, ob ihr gegenseitig … sehen wollt." | **„Ja, austauschen"** oder **„Nein"** |
 | Ihr habt gefragt | „Wartet auf Antwort von …" | **„Zurückziehen"** |
 | Ihr habt abgelehnt | „Ihr habt um … Nein gesagt." | **„Doch austauschen"** |
 | Die andere Einheit hat abgelehnt | „Möchte bei diesem Einsatz nichts austauschen." | – |
 | Kein Austausch | „Ihr seht nichts von …" | **„… fragen"** |
 
-Die erste offene Frage erscheint als Karte mit Ja und Nein. Statt Bestätigungsdialogen erscheint nach jeder Aktion unten links ein Hinweis mit **„Rückgängig"**.
+::callout{type="info"}
+Standorte der **eigenen Organisation** stehen immer in der Liste und lassen sich direkt fragen. Einheiten **anderer Organisationen** erscheinen erst, wenn zwischen euch schon etwas läuft: eine Anfrage, ein Austausch oder ein Nein. Andere Organisationen bindet ihr über die Regeln im Portal oder über „Für diesen Einsatz ändern" ein.
+::
 
-Ein **„Nein"** wird gespeichert: Die Frage verschwindet auf allen Geräten, und die andere Einheit kann bei diesem Einsatz nicht erneut fragen. Mit „Doch austauschen" lässt sich das Nein später zurücknehmen.
+Statt Bestätigungsdialogen erscheint nach jeder Aktion unten links ein Hinweis mit **„Rückgängig"**.
 
 ### Was andere von euch sehen
 
-Der eingeklappte Bereich **„Was andere von euch sehen"** nennt die Datenarten, die ihr teilt. Über **„Für diesen Einsatz ändern"** öffnet sich der Dialog, in dem sich Daten und Ziele nur für diesen Einsatz anpassen lassen. Nach Einsatzende bleibt nur dieser Bereich, und nur wenn geteilt wurde.
+Unter der Liste nennt **„Was andere von euch sehen"** die Datenarten, die ihr teilt. Über **„Für diesen Einsatz ändern"** öffnet sich der Dialog, in dem sich Daten und Ziele nur für diesen Einsatz anpassen lassen. Nach Einsatzende zeigt die Übersicht nur noch diesen Bereich, z. B. um geteilte Daten zurückzusetzen.
 
 ### Geteilte Inhalte
 

@@ -44,6 +44,10 @@ Unter jeder Kachel stehen folgende Aktionen zur Verfügung:
 | Kopieren | **Klonen**: Legt einen neuen Monitor mit denselben Einstellungen an |
 | Papierkorb | **Gerät löschen** |
 
+::callout{type="info"}
+**Einstellungen** und **Klonen** gibt es nur für Monitore des EinsatzMonitor Web. Bei einem Monitor, der zuletzt mit dem bisherigen EinsatzMonitor (Windows-Anwendung) angemeldet war, fehlen beide Symbole, weil die Windows-Anwendung ihre Einstellungen lokal speichert. Ein neu angelegter Monitor, an dem sich noch kein Bildschirm angemeldet hat, lässt sich dagegen schon vorab einrichten.
+::
+
 ---
 
 ## Einstellungen

@@ -60,6 +60,20 @@ Die CSV-Datei muss folgende Spalten enthalten:
 
 Auf **Standortebene** sind nur `FirstName`, `LastName` und `Email` erforderlich – die Benutzer werden automatisch dem aktuellen Standort zugeordnet. Auf **Organisationsebene** ist zusätzlich `Site` Pflichtfeld.
 
+Optional kann die Datei diese Spalte enthalten:
+
+| Spaltenname | Beschreibung |
+|---|---|
+| `PagerIssi` | ISSI des TETRA-Pagers. Wird als **TETRA-Pager-Nummer** im Benutzerprofil gespeichert, z. B. für die Alarmierung über TETRA. Leere Felder sind erlaubt |
+
+Beispiel:
+
+```text
+FirstName;LastName;Email;PagerIssi
+Max;Mustermann;max.mustermann@example.com;1234567
+Erika;Musterfrau;erika.musterfrau@example.com;
+```
+
 ### Importvorgang
 
 1. CSV-Datei auswählen – das System prüft die Datei vorab und zeigt eventuelle Fehler an

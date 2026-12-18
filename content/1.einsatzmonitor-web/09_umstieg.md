@@ -50,12 +50,12 @@ Wertet ihr Alarme bisher **lokal am Monitor** aus (E-Mail, Fax, DME oder TETRA-S
 
 ## So steigt ihr um
 
-1. **Monitor im Portal anlegen:** Legt einen neuen Monitor an oder klont den bestehenden. Öffnet dann die **Einstellungen** und richtet Standby-Bildschirme, Einsatzansicht und Töne ein (siehe [Monitore verwalten](/einsatzmonitor-web/08_monitore_verwalten)).
+1. **Monitor im Portal anlegen:** Legt einen neuen Monitor an. Öffnet dann die **Einstellungen** und richtet Standby-Bildschirme, Einsatzansicht und Töne ein (siehe [Monitore verwalten](/einsatzmonitor-web/08_monitore_verwalten)).
 2. **Neuen Bildschirm vorbereiten:** Browser einrichten, siehe [Einrichtung](/einsatzmonitor-web/02_einrichtung#schritt-2-bildschirm-vorbereiten).
 3. **Anmelden:** [monitor.feuersoftware.com](https://monitor.feuersoftware.com) öffnen und mit dem Monitor-Konto anmelden.
 4. **Testen:** Mit einem Probealarm prüfen, ob Einsatzansicht, Alarmton und Sprachausgabe wie gewünscht funktionieren.
 5. **Alten Monitor abschalten**, sobald alles passt.
 
 ::callout{type="info"}
-Für den Parallelbetrieb legt ihr am besten einen **eigenen Monitor** für den EinsatzMonitor Web an, z. B. per **Klonen** des bestehenden Monitors im Portal. So laufen alter und neuer Monitor unabhängig voneinander.
+Für den Parallelbetrieb legt ihr einen **eigenen Monitor** für den EinsatzMonitor Web an. So laufen alter und neuer Monitor unabhängig voneinander. Den bisherigen Monitor könnt ihr nicht klonen: Die Windows-Anwendung speichert ihre Einstellungen lokal, deshalb gibt es im Portal für diesen Monitor weder Einstellungen noch Klonen. Habt ihr mehrere Bildschirme, richtet zuerst einen Web-Monitor ein und klont dann diesen.
 ::

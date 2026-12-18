@@ -48,9 +48,9 @@ Habt ihr noch keine Bildschirme eingerichtet, zeigt der Monitor eine Standardaus
 | **Unwetterwarnungen** | Aktuelle amtliche Warnungen (Deutscher Wetterdienst bzw. MeteoAlarm). Nur sichtbar, wenn Warnungen vorliegen | – |
 | **Unwetterkarte** | Karte mit den Warngebieten und Liste der Warnungen | **Kartenausschnitt**: eigene Unwetterregion oder Landkreis der Region |
 | **Terminübersicht** | Liste der nächsten Termine, optional mit Zu- und Absagen | **Anmeldungen anzeigen**, **Max. Einträge** |
-| **Anstehende Termine** | Ein Termin pro Bildschirm mit allen Details | **Max. Bildschirme** (1–5) |
+| **Anstehende Termine** | Ein Termin pro Bildschirm mit allen Details | **Max. Bildschirme** (1–5), **Anhänge anzeigen** |
 | **News-Übersicht** | Liste aktueller News, Verkehrsbehinderungen mit Karte | **Max. Einträge** |
-| **Anstehende News** | Eine News pro Bildschirm | **Max. Bildschirme** |
+| **Anstehende News** | Eine News pro Bildschirm | **Max. Bildschirme**, **Anhänge anzeigen** |
 | **Benutzerverfügbarkeit** | Verfügbar, eingeschränkt und nicht verfügbar, mit Namen | **Sortierart** |
 | **Fahrzeugstatus** | Status aller Fahrzeuge, 20 Fahrzeuge pro Bildschirm | siehe [Fahrzeugstatus](#fahrzeugstatus) |
 | **Fahrzeugkarte** | Fahrzeuge mit GPS-Position auf der Karte | – (Kartentyp aus den Karteneinstellungen) |
@@ -98,7 +98,7 @@ Die nächsten Termine aus Connect mit Uhrzeit, Datum und Ort. Mit **Anmeldungen 
 
 ![Screenshot: Einzelner Termin](/images/einsatzmonitor-web/standby-termin-einzeln.jpg)
 
-Je ein Termin pro Bildschirm mit allen Details. Mit **Max. Bildschirme** (1–5) legt ihr fest, wie viele der nächsten Termine einzeln gezeigt werden.
+Je ein Termin pro Bildschirm mit allen Details. Mit **Max. Bildschirme** (1–5) legt ihr fest, wie viele der nächsten Termine einzeln gezeigt werden. Mit **Anhänge anzeigen** erscheint neben dem Text ein Bild aus den Anhängen des Termins (siehe [Anhänge anzeigen](#anhänge-anzeigen)).
 
 ### News-Übersicht
 
@@ -114,11 +114,22 @@ Je eine News pro Bildschirm in großer Schrift. Bei einer Verkehrsbehinderung er
 
 ![Screenshot: Einzelne News als Mitteilung](/images/einsatzmonitor-web/standby-news-mitteilung.jpg)
 
-Mit **Max. Bildschirme** (1–5) legt ihr fest, wie viele News einzeln gezeigt werden.
+Mit **Max. Bildschirme** (1–5) legt ihr fest, wie viele News einzeln gezeigt werden. Mit **Anhänge anzeigen** erscheint neben dem Text ein Bild aus den Anhängen der News (siehe [Anhänge anzeigen](#anhänge-anzeigen)).
 
 ::callout{type="info"}
 News legt ihr wie gewohnt im Connect Portal unter **News** an (siehe [News und Termine](/connect/08_news_und_termine)). Ohne aktuelle News werden beide News-Bildschirme übersprungen.
 ::
+
+### Anhänge anzeigen
+
+Bei **Anstehende Termine** und **Anstehende News** könnt ihr mit **Anhänge anzeigen** ein Bild neben dem Text einblenden, z. B. ein Plakat zum Tag der offenen Tür oder ein Foto zur Übung. Die Einstellung ist standardmäßig aus.
+
+- Angezeigt wird das **erste Bild** unter den Anhängen. Hängt das Bild deshalb als erste Datei an, wenn die News oder der Termin mehrere Anhänge hat.
+- Möglich sind **JPG, PNG, GIF, WebP, BMP und AVIF**. PDFs, Office-Dokumente und iPhone-Fotos im HEIC-Format werden nicht angezeigt. Hat die News oder der Termin kein passendes Bild, bleibt die Ansicht wie gewohnt ohne Bild.
+- Bei großen Bildern (über 5 MB) zeigt der Monitor ein verkleinertes Vorschaubild. Für eine scharfe Darstellung ladet das Bild deshalb in einer Größe bis 5 MB hoch.
+- Bei einer **Verkehrsbehinderung** hat die Karte Vorrang, dann wird kein Bild angezeigt.
+
+Anhänge fügt ihr beim Erstellen oder Bearbeiten der News bzw. des Termins im Portal hinzu (siehe [News und Termine – Anhänge](/connect/08_news_und_termine#anhänge)).
 
 ### Benutzerverfügbarkeit
 
