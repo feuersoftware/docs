@@ -5,7 +5,7 @@ author:
   description: Das FeuerSoftware Entwicklungsteam
 date: 2026-12-22
 description: Gefahrene Strecke und Gesamtzahl Personen im Einsatzbericht, Infrastruktur-Ebenen auf der Einsatzkarte, Kalender-Import, mehrere Anhänge auf einmal, Kurzlinks in E-Mails und ein aufgeräumter EinsatzMonitor Web.
-image: /images/einsatzmonitor-web/standby-fahrzeugkarte.jpg
+image: /images/blog/connect-update-dezember-2026.jpg
 minRead: 5
 navigation: false
 ---
