@@ -28,6 +28,8 @@ Die Anmeldung per QR-Code ist aktuell nur in der **Beta-Version der EinsatzApp**
 
 Die App meldet **„Monitor verbunden“** und der Bildschirm meldet sich nach wenigen Sekunden an.
 
+Die QR-Anmeldung lässt sich auch direkt öffnen: [monitor.feuersoftware.com/qr-login](https://monitor.feuersoftware.com/qr-login). Praktisch, wenn ihr den Bildschirm per Autostart oder Lesezeichen einrichtet.
+
 ![Screenshot: QR-Code-Anmeldung am Monitor](/images/einsatzmonitor-web/login-qr.jpg)
 
 ::callout{type="info"}

@@ -170,7 +170,7 @@ Mitglieder können in der EinsatzApp-Einstellung **„Termine mit Gerätekalende
 
 An **News** und **Termine** können Dateien angehängt werden – z. B. ein Dienstplan als PDF, eine Anfahrtsskizze oder Fotos.
 
-**Beim Erstellen:** Im Formular unter **„Anhänge"** auf **„Anhang hinzufügen"** klicken, Datei wählen und optional eine **Beschreibung** eingeben. Die Dateien werden beim Speichern hochgeladen.
+**Beim Erstellen:** Im Formular unter **„Anhänge"** auf **„Anhang hinzufügen"** klicken, eine oder mehrere Dateien wählen und optional eine **Beschreibung** eingeben. Die Dateien werden beim Speichern hochgeladen.
 
 ![Screenshot: News mit Anhang in der Detailansicht](/images/connect/08_news_anhaenge.png)
 

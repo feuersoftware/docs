@@ -34,7 +34,7 @@ Für jeden Bildschirm könnt ihr einstellen:
 Klickt anschließend auf **Speichern**. Die Änderungen erscheinen ohne Neustart auf dem Monitor.
 
 ::callout{type="info"}
-Habt ihr noch keine Bildschirme eingerichtet, zeigt der Monitor eine Standardauswahl: Uhrzeit, Wetter, Wetterwarnungen, News, Termine, Statistik, Fahrzeugstatus und Verfügbarkeit.
+Habt ihr noch keine Bildschirme eingerichtet, zeigt der Monitor eine Standardauswahl: Uhrzeit, Wetter, Wetterwarnungen, News, Termine, Statistik, Fahrzeugstatus und Verfügbarkeit. Bei neu angelegten Monitoren ist **Karussell aktiviert** von Anfang an eingeschaltet.
 ::
 
 ---
@@ -159,15 +159,19 @@ Je 20 Fahrzeuge bilden einen Bildschirm. Bei mehr Fahrzeugen legt der Monitor au
 
 Die Karte zeigt alle Fahrzeuge mit aktueller GPS-Position, z. B. über die EinsatzApp oder einen [GPS-Tracker](/connect/21_gps_tracker). Den Kartentyp (OpenStreetMap oder Google) übernimmt sie aus den [Karteneinstellungen](/einsatzmonitor-web/06_einsatzansicht#karte).
 
+Die Karte zoomt automatisch so, dass alle Fahrzeuge zu sehen sind. Einzelne Ausreißer, die mehr als 50 km von den übrigen Fahrzeugen entfernt sind (z. B. ein Fahrzeug in der Werkstatt), ziehen die Karte dabei nicht auf.
+
 ### Einsatz History
 
 ![Screenshot: Einsatz History](/images/einsatzmonitor-web/standby-einsatz-history.jpg)
 
-Die letzten 20 Einsätze mit Status (aktiv oder geschlossen), Uhrzeit, Stichwort und Adresse, oben die Anzahl aktiver, geschlossener und aller Einsätze. Mit **Sachverhalt anzeigen** und **Adresse anzeigen** blendet ihr diese Angaben ein oder aus. Ist im Einsatz-Bildschirm **Adresse maskieren** aktiv, gilt das auch hier.
+Die letzten Einsätze (höchstens 20) mit Status (**AKTIV** oder **GESCHLOSSEN**) und der Farbe ihrer Priorität, Uhrzeit, Stichwort und Adresse. Mit **Sachverhalt anzeigen** und **Adresse anzeigen** blendet ihr diese Angaben ein oder aus. Ist im Einsatz-Bildschirm **Adresse maskieren** aktiv, gilt das auch hier. Der Monitor zeigt so viele Einsätze, wie ohne Scrollen auf den Bildschirm passen.
 
 ### Einsatzstatistiken
 
-Kennzahlen zu euren Einsätzen, z. B. Einsätze in diesem Monat, nach Tageszeit und Wochentag, Einsätze pro Tag und Woche, durchschnittliche Einsatzdauer sowie häufigstes Stichwort und häufigste Kategorie.
+![Screenshot: Einsatzstatistiken](/images/einsatzmonitor-web/standby-einsatzstatistiken.jpg)
+
+Kennzahlen zu euren Einsätzen, z. B. Einsätze in diesem Monat, nach Tageszeit und Wochentag, Einsätze pro Tag und Woche, durchschnittliche Einsatzdauer sowie häufigstes Stichwort und häufigste Kategorie. Die Ansicht passt sich an die Bildschirmgröße an, sodass alles ohne Scrollen sichtbar ist.
 
 ### Fußball-Bundesliga und Fußball-Meisterschaft
 
@@ -192,7 +196,7 @@ Meldungen aus einem beliebigen RSS-Feed, z. B. vom Deutschen Feuerwehrverband (`
 Eine beliebige Webseite direkt auf dem Monitor, z. B. eine Pegelanzeige, ein Dienstplan oder die Homepage eurer Feuerwehr. Tragt die Adresse unter **URL** ein.
 
 ::callout{type="info"}
-Manche Webseiten erlauben es nicht, in andere Seiten eingebettet zu werden. Sie bleiben im Weblink-Bildschirm leer. Bietet die Seite einen RSS-Feed an, nutzt stattdessen den Bildschirmtyp **RSS-Feed**.
+Manche Webseiten erlauben es nicht, in andere Seiten eingebettet zu werden. Der Monitor zeigt dann einen Hinweis statt der Seite. Bietet die Seite einen RSS-Feed an, nutzt stattdessen den Bildschirmtyp **RSS-Feed**.
 ::
 
 ::callout{type="info"}

@@ -170,9 +170,21 @@ Mit dem neuen Dateispeicher stehen Anhänge in folgenden Bereichen zur Verfügun
 
 Ein Klick auf einen Anhang öffnet die **Vorschau**. Direkt angezeigt werden Bilder, PDFs und Videos; Word- und Excel-Dateien werden über den Microsoft-Office-Viewer dargestellt. HEIC-Bilder und MOV-Videos lassen sich meist nur in Safari anzeigen – ansonsten steht der Download zur Verfügung.
 
+### Mehrere Dateien hochladen
+
+Bei Einsätzen, News, Terminen und Mängelmeldungen lassen sich **mehrere Dateien auf einmal** hochladen. Im Einsatzprotokoll erscheint dafür nur ein gemeinsamer Eintrag.
+
 ### Anhang melden
 
 Über das **Fahnen-Symbol** („Melden") können Anhänge mit unangemessenem oder rechtswidrigem Inhalt gemeldet werden. Die Meldung geht an die Standortadministratoren und an FeuerSoftware und wird geprüft. Gesperrte Dateien können anschließend nicht mehr heruntergeladen werden.
+
+### Kurzlinks in E-Mails und Ausdrucken
+
+E-Mails von Connect zum Dateispeicher (z. B. zur Nextcloud-Verbindung, zum vollen Speicher oder zu gemeldeten Dateien) und zu Mängelmeldungen enthalten **Kurzlinks**. Auch der QR-Code auf einer [gedruckten Mängelmeldung](/connect/10_defektberichte#pdf-export) ist ein Kurzlink.
+
+- Nach dem Login öffnet der Link direkt die richtige Seite im Portal und wechselt dabei zum passenden Standort.
+- Links in E-Mails gelten **30 Tage**, Links auf Ausdrucken **90 Tage**.
+- Ist der Link abgelaufen oder fehlt euch der Zugriff auf die Seite, erklärt eine Meldung, woran es liegt.
 
 ---
 

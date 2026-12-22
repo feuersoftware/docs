@@ -28,12 +28,16 @@ Es gibt zwei Wege:
 
 Im Dialog **„Anhang hinzufügen"**:
 
-1. **„Datei auswählen"** – eine Datei vom Gerät auswählen (je Vorgang eine Datei) – oder **„Aus Nextcloud"**, siehe unten
+1. **„Datei auswählen"** – eine oder mehrere Dateien vom Gerät auswählen – oder **„Aus Nextcloud"**, siehe unten
 2. **Beschreibung** – optional
 3. **Standort** – optional, siehe unten
 4. **„Hochladen"**
 
 **Unterstützte Dateitypen:** Bilder (JPG, PNG, GIF, WebP, BMP, SVG, HEIC/HEIF), Dokumente (PDF, Word, Excel, TXT, CSV) und Videos (MP4, WebM, MOV). Maximale Größe: 25 MB im Connect Storage, 250 MB bei Ablage in einer Nextcloud.
+
+Werden mehrere Dateien zusammen hochgeladen, hat jede Datei ihr eigenes Feld für die Beschreibung. Der Standort gilt für alle Dateien. Im Protokoll erscheint dafür nur **ein Eintrag**.
+
+![Screenshot: Dialog „Anhang hinzufügen" mit drei ausgewählten Dateien](/images/einsatzmanager/11_mehrere_dateien.png){style="max-width: 420px"}
 
 > Auf Tablets und Smartphones bietet der Dateiauswahl-Dialog des Betriebssystems in der Regel auch direkt die **Kamera** an.
 
@@ -102,7 +106,7 @@ Anhänge mit Standort erscheinen auf der Einsatzkarte (kleine Karte und Vollbild
 
 ## Anhänge im Protokoll
 
-Jedes Hinzufügen und Löschen eines Anhangs wird automatisch im **Protokoll** vermerkt. Der Eintrag **„Einsatzanhang hinzugefügt"** nennt den Dateinamen und – falls vorhanden – die Koordinaten (z. B. *Anhang "Vorne.jpeg" wurde hinzugefügt (Ort: 50.14494, 8.39624)*) und zeigt ein Vorschaubild mit dem Link **„Anhang ansehen"** – so ist die Bilddokumentation direkt im zeitlichen Ablauf des Einsatzes nachvollziehbar.
+Jedes Hinzufügen und Löschen eines Anhangs wird automatisch im **Protokoll** vermerkt. Mehrere zusammen hochgeladene Dateien ergeben einen gemeinsamen Eintrag. Der Eintrag **„Einsatzanhang hinzugefügt"** nennt den Dateinamen und – falls vorhanden – die Koordinaten (z. B. *Anhang "Vorne.jpeg" wurde hinzugefügt (Ort: 50.14494, 8.39624)*) und zeigt ein Vorschaubild mit dem Link **„Anhang ansehen"** – so ist die Bilddokumentation direkt im zeitlichen Ablauf des Einsatzes nachvollziehbar.
 
 Die neuen Ereignisse („Anhang hinzugefügt" / „Anhang gelöscht") sind im Protokollfilter standardmäßig eingeschlossen und können dort bei Bedarf ausgeblendet werden.
 
@@ -147,6 +151,8 @@ Im PDF erscheint die Lagekarte als **eigene Seite** – vor der Bilddokumentatio
 ### Erstellte Berichte
 
 Jeder heruntergeladene, gedruckte oder per E-Mail versendete Einsatzbericht wird automatisch als PDF gespeichert und erscheint im Bereich „Anhänge" unter **„Erstellte Berichte"** – mit Datum, Größe und einer Zusammenfassung der enthaltenen Abschnitte (z. B. „Eigene Auswahl: Einsatzdaten, Einsatzprotokoll (3 Kategorien), Lagekarte (3 Formen), 4 Bilder"). Konnte beim Erstellen keine Hintergrundkarte geladen werden, steht bei der Lagekarte zusätzlich „ohne Hintergrundkarte". Gespeicherte Berichte können heruntergeladen und gelöscht werden.
+
+> Liegen die Fotos in einer Nextcloud, die beim Erstellen nicht antwortet, wartet Connect höchstens 30 Sekunden. Danach wird der Bericht ohne die fehlenden Fotos erstellt; sie stehen im PDF unter **„Bilder nicht verfügbar"**. Eine Kopie unter „Erstellte Berichte" wird in diesem Fall nicht abgelegt. Erstellt den Bericht später erneut, wenn die Nextcloud wieder erreichbar ist.
 
 ---
 

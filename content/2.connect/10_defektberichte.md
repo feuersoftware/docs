@@ -115,7 +115,7 @@ Mängelmeldung in der Übersicht öffnen → Detailansicht:
 
 ## Anhänge
 
-An Mängelmeldungen können Fotos und Dateien angehängt werden – beim Erstellen oder später in der Detailansicht im Bereich **„Anhänge"**.
+An Mängelmeldungen können Fotos und Dateien angehängt werden, auch mehrere auf einmal – beim Erstellen oder später in der Detailansicht im Bereich **„Anhänge"**.
 
 - **Vorschau:** Ein Klick auf einen Anhang öffnet Bilder, PDFs, Videos und Office-Dokumente direkt in der Vorschau.
 - **Aktionen:** Herunterladen, Beschreibung bearbeiten, [Melden](/connect/23_dateispeicher#anhang-melden) und Löschen.
@@ -133,4 +133,4 @@ Mängelmeldungen können als PDF heruntergeladen und ausgedruckt werden.
 
 Detailansicht öffnen → **„Bericht"** (oben rechts) → PDF herunterladen.
 
-Der PDF-Export enthält einen QR-Code, über den direkt zur Mängelmeldung im Connect Portal navigiert werden kann.
+Der PDF-Export enthält einen QR-Code, über den direkt zur Mängelmeldung im Connect Portal navigiert werden kann. Der QR-Code enthält einen [Kurzlink](/connect/23_dateispeicher#kurzlinks-in-e-mails-und-ausdrucken), der **90 Tage** gültig ist.

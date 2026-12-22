@@ -81,6 +81,17 @@ In der Karte wird eine **Legende** zu den Navlog-Kartensymbolen eingeblendet.
 
 > Voraussetzung: Die Navlog-Schnittstelle muss im Connect-Portal aktiviert und die Zugangsdaten hinterlegt sein.
 
+**Infrastruktur**
+
+Im Menü **„Infrastruktur"** lassen sich zwei Gruppen von Ebenen einblenden:
+
+- **Schienennetz** (Daten: DB InfraGO): Bahnstrecken sowie Bahnhöfe & Haltepunkte
+- **Bundesweite Punkte** (Daten: BKG): Autobahnkilometer, Traumazentren, Hubschrauberlandeplätze, Flughäfen, Häfen, Haltestellen und Grenzübergänge
+
+So seht ihr etwa bei Einsätzen auf der Autobahn oder an Bahnstrecken schnell, wo ihr euch befindet und wo der nächste Landeplatz liegt. Alle Ebenen sind zunächst ausgeschaltet und werden bei Bedarf einzeln eingeblendet.
+
+![Screenshot: Einsatzkarte mit geöffnetem Menü „Infrastruktur" und eingeblendeten Ebenen](/images/einsatzmanager/05_infrastruktur.jpg)
+
 ### Fahrzeug auf Karte verschieben
 
 Wenn Fahrzeuge keine Live-Position empfangen, kann die Position manuell gesetzt werden: Klicke auf die gewünschte Position auf der Karte und wähle dann **„Fahrzeug hierher bewegen"**, um das entsprechende Fahrzeug auszuwählen.
@@ -167,6 +178,10 @@ Protokolleinträge zeigen zusätzlich, aus welcher Anwendung sie stammen: **Eins
 ### Einsatzbericht (PDF-Export)
 
 Über den Reiter **„Bericht"** in der Einsatzdetailseite kann das Protokoll als PDF heruntergeladen werden. Welche Seiten der Bericht enthält (Einsatzdaten, ergänzende Informationen, Fahrzeugbesatzung, Lagemeldungen, Protokoll), wird zentral in den **Organisationseinstellungen im Connect-Portal** festgelegt.
+
+Auf der Seite **Fahrzeugbesatzung** stehen je Fahrzeug auch die **gefahrene Strecke** (sofern eingetragen, siehe [Zugeteilte Einheiten](#zugeteilte-einheiten)) und die **„Gesamtzahl Personen"**. Ist Atemschutz aktiviert, steht dort zusätzlich die Zahl der PA-Träger, und auch **Fahrzeugführer** und **Maschinist** haben ein PA-Kästchen.
+
+Liegen die Fotos der Bilddokumentation in einer Nextcloud, die gerade nicht antwortet, wird der Bericht trotzdem erstellt: Nach 30 Sekunden geht es ohne die Nextcloud weiter. Die fehlenden Fotos stehen dann im Bericht unter **„Bilder nicht verfügbar"**, und unter „Erstellte Berichte" wird in diesem Fall keine Kopie abgelegt.
 
 Für die Protokollseite des Berichts lässt sich auswählen, welche Ereignisarten enthalten sind. Standardmäßig ausgewählt sind Änderungen der Besatzung, Anlegen, Ändern, Abbrechen und Beenden des Einsatzes, übermittelte Lagemeldungen und **manuelle Protokolleinträge**. Die Auswahl merkt sich der Browser. Eine früher gespeicherte Auswahl wurde mit dem Update einmal auf diesen Standard zurückgesetzt.
 
@@ -265,6 +280,10 @@ Grundsätzlich werden alle Connect-Fahrzeuge automatisch geladen und stehen zur 
 - Funkstatus
 - Zeitstempel der Alarmierung / Zuteilung / Abrückung
 
+Die Liste lässt sich nach **Bereich** gruppieren, also nach den [Kartenbereichen](#kartenformen-zeichnen), denen die Fahrzeuge zugeordnet sind. Die gewählte Sortierung bleibt beim Wechsel auf eine andere Seite erhalten.
+
+![Screenshot: Zugewiesene Einheiten, gruppiert nach Bereich](/images/einsatzmanager/05_einheiten_nach_bereich.png){style="max-width: 420px"}
+
 ### Einheit dem Einsatz zuweisen
 
 Über den **+**-Button können weitere Fahrzeuge dem Einsatz hinzugefügt werden. Im Dropdown-Feld werden die Fahrzeuge der eigenen Organisation vorgeschlagen. Es handelt sich dabei um ein **Freitext-Feld**: Es kann auch ein beliebiger Funkrufname eingegeben werden, der dann als **temporäres Fahrzeug** zur Einsatzliste hinzugefügt wird. Dies ist insbesondere nützlich, um organisationsfremde Fahrzeuge übersichtlich im Einsatz zu erfassen und zu koordinieren.
@@ -274,6 +293,9 @@ Grundsätzlich werden alle Connect-Fahrzeuge automatisch geladen und stehen zur 
 Ein Klick auf ein Fahrzeug in der Liste öffnet die Detailansicht. Dort können:
 - **Besatzungsmitglieder** namentlich zugewiesen werden (inkl. PA-Tauglichkeit)
 - **Funktionen** festgelegt werden: Maschinist, Fahrzeugführer u. a.
+- die **gefahrene Strecke** des Fahrzeugs eingetragen werden. Sie erscheint im Einsatzbericht.
+
+![Screenshot: Detailansicht eines Fahrzeugs mit dem Feld „Gefahrene Strecke"](/images/einsatzmanager/05_gefahrene_strecke.png)
 
 Die Stärke (z. B. 1/8 4 AGT) wird im Einsatz hinterlegt und ist für alle Beteiligten sichtbar. Die namentliche Besatzung wird im **Einsatzbericht (PDF)** aufgeführt.
 

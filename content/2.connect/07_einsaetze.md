@@ -84,7 +84,7 @@ Das Protokoll kann nach Sichtbarkeit gefiltert werden (öffentlich / intern). Je
 
 > Ein detailliertes **Zugriffsprotokoll** (wer den Einsatz wann und wie lange angesehen hat) steht aktuell im [EinsatzManager](/einsatzmanager/05_einsatzdetails#zugriffsprotokoll) zur Verfügung.
 
-Das Hinzufügen und Löschen von Anhängen wird automatisch protokolliert (**„Anhang hinzugefügt"** / **„Anhang gelöscht"**); über **„Anhang öffnen"** lässt sich der Anhang direkt aus dem Protokoll ansehen.
+Das Hinzufügen und Löschen von Anhängen wird automatisch protokolliert (**„Anhang hinzugefügt"** / **„Anhang gelöscht"**). Mehrere zusammen hochgeladene Dateien ergeben einen gemeinsamen Eintrag; über **„Anhang öffnen"** lässt sich der Anhang direkt aus dem Protokoll ansehen.
 
 ### Tab: Anhänge
 
@@ -92,7 +92,7 @@ Fotos und Dateien zum Einsatz – z. B. Einsatzfotos, Skizzen oder Dokumente.
 
 ![Screenshot: Tab „Anhänge" mit erstelltem Einsatzbericht](/images/connect/07_einsatz_anhaenge.png)
 
-- **Hinzufügen:** Datei wählen, optional Beschreibung und **Standort** angeben. Der Standort wird auf einer Karte gesetzt, per **„Meinen Standort verwenden"** übernommen oder bei Fotos mit GPS-Daten automatisch ausgelesen („Aus Foto").
+- **Hinzufügen:** Eine oder mehrere Dateien wählen, optional Beschreibung und **Standort** angeben. Der Standort wird auf einer Karte gesetzt, per **„Meinen Standort verwenden"** übernommen oder bei Fotos mit GPS-Daten automatisch ausgelesen („Aus Foto").
 - **Verwalten:** Vorschau, Herunterladen, Beschreibung bearbeiten, Standort setzen/bearbeiten, [Melden](/connect/23_dateispeicher#anhang-melden), Löschen.
 - **Geteilte Anhänge** aus verbundenen Einsätzen anderer Standorte/Organisationen (siehe [Einsatzdaten teilen](#einsatzdaten-teilen)) sind mit „Geteilt von {Standort}" gekennzeichnet und nicht veränderbar.
 - **Erstellte Berichte:** Jeder heruntergeladene Einsatzbericht wird automatisch als PDF gespeichert und hier aufgelistet.
@@ -105,7 +105,7 @@ Im EinsatzManager werden Anhänge mit Standort zusätzlich auf der Einsatzkarte 
 
 ## Einsatzbericht herunterladen
 
-Für abgeschlossene Einsätze kann ein Einsatzbericht als PDF heruntergeladen werden. Welche Seiten/Inhalte der Bericht enthält, wird zentral in den [Organisationseinstellungen](./12_organisationseinstellungen#einsatzberichte) festgelegt.
+Für abgeschlossene Einsätze kann ein Einsatzbericht als PDF heruntergeladen werden. Die Seite zur Fahrzeugbesatzung enthält je Fahrzeug die im EinsatzManager eingetragene **gefahrene Strecke** und die **„Gesamtzahl Personen"**, bei aktiviertem Atemschutz mit der Zahl der PA-Träger. Hängt die Nextcloud mit den Fotos, wird der Bericht nach 30 Sekunden ohne sie erstellt (siehe [EinsatzManager: Erstellte Berichte](/einsatzmanager/11_anhaenge_und_dokumente#erstellte-berichte)). Welche Seiten/Inhalte der Bericht enthält, wird zentral in den [Organisationseinstellungen](./12_organisationseinstellungen#einsatzberichte) festgelegt.
 
 ### Berichtsabschnitte, Lagekarte und Bilddokumentation
 
