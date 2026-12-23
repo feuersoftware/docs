@@ -13,7 +13,7 @@ Die Einrichtung besteht aus drei Schritten:
 
 ## Schritt 1: Monitor im Connect Portal anlegen
 
-1. Meldet euch im [Connect Portal](https://connect.feuersoftware.com/v2/) an.
+1. Meldet euch im [Connect Portal](https://connect.feuersoftware.com/) an.
 2. Wählt den **Standort**, für den der Monitor gedacht ist.
 3. Öffnet in der Seitenleiste **Geräte** und dort den Reiter **Monitor**.
 4. Klickt auf **Neuen Monitor erstellen**.
