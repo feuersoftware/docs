@@ -23,7 +23,7 @@ Die kleinste erwerbbare Lizenz beinhaltet **25 Benutzer / Geräte**. Erweiterung
 
 ## Teststellung / Proof of Concept
 
-Ein Testaccount kann jederzeit im [Connect Portal](https://connect.feuersoftware.com/Account/RegisterOrganization) angelegt werden. Der unverbindliche Testzeitraum beträgt **90 Tage**. Danach muss eine Lizenz erworben werden oder die Organisation wird deaktiviert. Eine deaktivierte Organisation kann durch Bestellung einer Lizenz jederzeit wieder aktiviert werden.
+Ein Testaccount kann jederzeit im [Connect Portal](https://connect.feuersoftware.com/registerOrganization) angelegt werden. Der unverbindliche Testzeitraum beträgt **90 Tage**. Danach muss eine Lizenz erworben werden oder die Organisation wird deaktiviert. Eine deaktivierte Organisation kann durch Bestellung einer Lizenz jederzeit wieder aktiviert werden.
 
 ---
 

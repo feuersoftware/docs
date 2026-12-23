@@ -42,7 +42,7 @@ Die TOMs beschreiben, welche konkreten Schutzmaßnahmen FeuerSoftware zum Schutz
 
 Die vollständige Datenschutzerklärung für FeuerSoftware Connect beschreibt, welche Daten zu welchem Zweck verarbeitet werden, wie lange sie gespeichert werden und welche Rechte Betroffene haben.
 
-[Datenschutzerklärung einsehen](https://connect.feuersoftware.com/DataPrivacyPolicy)
+[Datenschutzerklärung einsehen](https://connect.feuersoftware.com/dataPrivacyPolicy)
 
 ---
 

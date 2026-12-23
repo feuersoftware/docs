@@ -38,7 +38,7 @@ Folgende Voraussetzungen müssen vor dem Betrieb erfüllt sein:
 - **.NET 10.0 Runtime** oder neuer
 - **TetraControl** läuft dauerhaft und der integrierte Webserver ist aktiviert
 - Ein **TetraControl-Benutzer** mit ausreichenden Webserver-Berechtigungen
-- Pro Connect-Standort ein **„Public Connect API"-Schlüssel**: [connect.feuersoftware.com/v2/app/interfaces](https://connect.feuersoftware.com/v2/app/interfaces)
+- Pro Connect-Standort ein **„Public Connect API"-Schlüssel**: [connect.feuersoftware.com/app/interfaces](https://connect.feuersoftware.com/app/interfaces)
 - Fahrzeuge und Benutzer müssen in Connect mit den korrekten **ISSIs** gepflegt sein
 
 ::warning
