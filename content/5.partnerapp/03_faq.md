@@ -35,13 +35,13 @@ Ja. Ein **Organisations-Administrator** muss den Partnermodus im Connect Portal 
 
 **Connect Portal → Organisations-Ebene → Organisationseinstellungen → Allgemein → „Partnermodus aktiviert"**
 
-Ohne diese Aktivierung kann kein QR-Code in der EinsatzApp generiert werden.
+Ohne diese Aktivierung ist „Partner verbinden“ in der EinsatzApp ausgegraut.
 
 ---
 
 ## Die Einsatzkraft ist in zwei Organisationen – wie wird das gehandhabt?
 
-Für jede Organisation muss die Verbindung separat eingerichtet werden. In der EinsatzApp unter „Partner verbinden" kann vor dem QR-Code die gewünschte Organisation ausgewählt werden. Der Partner scannt dann für jede Organisation einen eigenen Code.
+Für jede Organisation muss die Verbindung separat eingerichtet werden. Der Partner zeigt dafür jeweils einen QR-Code in der PartnerApp an, den die Einsatzkraft in der EinsatzApp unter „Partner verbinden“ scannt, während die jeweilige Organisation aktiv ist.
 
 ---
 
@@ -53,4 +53,4 @@ Jede Verbindung hat ein Ablaufdatum, das in der PartnerApp unter dem jeweiligen 
 
 ## Was passiert, wenn der QR-Code beim Scannen nicht funktioniert?
 
-Der QR-Code ist nur wenige Minuten gültig. Falls er abgelaufen ist, einfach in der EinsatzApp einen neuen generieren. Außerdem Internetverbindung und Kameraberechtigung prüfen.
+Falls der QR-Code abgelaufen ist, einfach in der PartnerApp einen neuen anzeigen lassen. Außerdem Internetverbindung, Kameraberechtigung in der EinsatzApp und den aktivierten Partnermodus prüfen.
