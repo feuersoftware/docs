@@ -12,7 +12,7 @@
 # so every build (PR check and deploy) runs on the same bytes. Node 26 is the Active
 # LTS line (maintenance from 2027-10-20, end of life 2029-04-30). Dependabot's weekly
 # docker update moves tag and digest forward; keep builder and runner in step.
-FROM node:26.14.0-trixie@sha256:7cac8c49096be811e6fd4b965ace0998580f863837b09ad882cc236c461ac48a AS builder
+FROM node:26.15.1-trixie@sha256:92161bd46fb90ae229ff170d73c37f231bb152f52d2264b72b8ac5d00c760f21 AS builder
 
 WORKDIR /app
 
@@ -43,7 +43,7 @@ RUN test -f .output/server/index.mjs
 # Only Nitro's self-contained output is shipped. The image must match the
 # builder's Node release and libc (glibc, same Debian variant), because
 # .output/server/node_modules contains native addons built for them.
-FROM node:26.14.0-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS runner
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS runner
 
 WORKDIR /app
 
